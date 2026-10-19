@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "Anatomy",
+  "project_id": "a0b44a3c-85d8-4738-a5a8-a55a8305511a"
+}
