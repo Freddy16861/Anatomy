@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "checks": [
+    "six engines, physical tile instances, static geometry batching",
+    "four modes, representative stages, repeatable seeking",
+    "all six system focus views and return to ship",
+    "real playback, pause, slider and keyboard controls",
+    "actual orbit drag and theme control",
+    "390px mobile layout, no horizontal overflow",
+    "offline export; reduced motion starts static but explicit user playback works",
+    "offline portfolio → Starship V3 → portfolio navigation"
+  ],
+  "initial": {
+    "mode": "exterior",
+    "progress": 0,
+    "playing": false,
+    "cutaway": false,
+    "selected": "skin",
+    "inspection": null,
+    "pose": {
+      "p": 0,
+      "pitch": 0,
+      "yaw": 0,
+      "roll": -0.13,
+      "explode": 0,
+      "flap": 0.1,
+      "heat": 0,
+      "throttle": 0,
+      "flow": 0,
+      "phase": 0,
+      "travelX": 0,
+      "travelY": 0,
+      "engine1": 0,
+      "engine2": 0,
+      "engine3": 0
+    },
+    "camera": [
+      68.40032378928139,
+      6.840032378928143,
+      102.60048568392209
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "stats": {
+      "parts": 839,
+      "tiles": 10589,
+      "engines": 6
+    },
+    "render": {
+      "calls": 186,
+      "triangles": 2314416
+    },
+    "reduced": false,
+    "inView": true,
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0.009063916796351186,
+      -0.13924843358876018,
+      -0.06431872631601782,
+      0.9881249013158562
+    ],
+    "plumes": [
+      {
+        "power": 0,
+        "time": 0,
+        "visible": false,
+        "cameraDistance": 0
+      },
+      {
+        "power": 0,
+        "time": 0,
+        "visible": false,
+        "cameraDistance": 0
+      },
+      {
+        "power": 0,
+        "time": 0,
+        "visible": false,
+        "cameraDistance": 0
+      }
+    ]
+  },
+  "errors": [],
+  "requests": []
+}

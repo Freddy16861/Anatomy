@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "checks": [
+    "scene built (23 draw calls); glasses 153 × 124 mm",
+    "seven modes at representative stages; optics (4,966 nits, η 8.0 %), band, EMG and gesture readouts match the pure model",
+    "twelve parts selectable across glasses and band; focus opens the right exploded view; half-sections; scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "labs: 15 % mirrors → 14 % uniform, graded → 100 %; band rotated 25° → 0/12, loose → false triggers, snug → 12/12, all from the pure model",
+    "six-step scroll story; step buttons jump into the lab",
+    "theme toggle",
+    "390px mobile layout in all seven modes and the story, no horizontal overflow",
+    "offline export; reduced motion static until the user plays",
+    "English page fully translated",
+    "offline portfolio → Meta Display → portfolio"
+  ],
+  "initial": {
+    "mode": "wear",
+    "progress": 0.3,
+    "playing": false,
+    "cut": false,
+    "selected": "waveguide",
+    "phase": 1,
+    "camera": [
+      -0.1837458642260564,
+      0.15811879633908477,
+      -0.17581954742018827
+    ],
+    "target": [
+      -0.065,
+      -0.02,
+      0.22
+    ],
+    "render": {
+      "calls": 23,
+      "triangles": 70888
+    },
+    "reduced": false,
+    "inView": true,
+    "labels": [
+      "右眼看到的画面（位置示意）"
+    ],
+    "readout": [
+      "69 g（大号 70 g）",
+      "单眼 600 × 600 · 20°",
+      "30–5,000 nits",
+      "≈ 2%",
+      "6 小时 · 盒 30 小时"
+    ],
+    "hud": true
+  },
+  "errors": [],
+  "requests": []
+}

@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "checks": [
+    "satellite built: 2 wings ~30 m span, 3 laser heads, 1584-satellite shell",
+    "four modes at representative stages; explode labels; latency readouts match the model",
+    "six systems selectable; focus opens exploded view; thruster firing toggle",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "theme toggle",
+    "390px mobile layout in all four modes, no horizontal overflow",
+    "offline export; reduced motion static until user plays",
+    "offline portfolio → 星链 → portfolio"
+  ],
+  "initial": {
+    "mode": "exterior",
+    "progress": 1,
+    "playing": false,
+    "thrust": false,
+    "selected": "bus",
+    "pose": {
+      "phase": 2,
+      "deploy": 1,
+      "track": 1,
+      "explode": 0,
+      "spin": 0
+    },
+    "camera": [
+      33.16911931587084,
+      20.730699572419276,
+      41.461399144838545
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "stats": {
+      "parts": 601,
+      "wings": 2,
+      "panels": 16,
+      "lasers": 3,
+      "satellites": 1584,
+      "routes": 3
+    },
+    "render": {
+      "calls": 135,
+      "triangles": 22004
+    },
+    "reduced": false,
+    "inView": true,
+    "labels": [],
+    "readout": null
+  },
+  "errors": [],
+  "requests": []
+}

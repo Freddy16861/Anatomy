@@ -1,0 +1,328 @@
+{
+  "passed": true,
+  "checks": [
+    "six systems reveal highlight and focus",
+    "exit focus restores whole car",
+    "mobile focus scrolls to model",
+    "animated full and partial restore",
+    "restore closes cutaway",
+    "reduced-motion instant restore",
+    "Thrust two seats and rear vessel",
+    "Rocket one seat and two vessels",
+    "configuration switches geometry",
+    "flight forces Rocket",
+    "suction airflow visible",
+    "airflow toggle restores solid view",
+    "fixed-camera forward jump",
+    "four modes",
+    "full-turn landing",
+    "animation advances",
+    "pause stable",
+    "seek",
+    "replay",
+    "repeat switches",
+    "system selection",
+    "3D picking",
+    "cutaway",
+    "theme",
+    "bottom view",
+    "mouse wheel zoom",
+    "played landing and stop",
+    "keyboard",
+    "390px layout",
+    "mobile mode buttons",
+    "reduced motion",
+    "offline file URL",
+    "zero runtime requests",
+    "zero browser errors"
+  ],
+  "results": [
+    {
+      "mode": "explode",
+      "p": 1,
+      "state": {
+        "mode": "explode",
+        "progress": 1,
+        "playing": false,
+        "inspection": null,
+        "stage": {
+          "ceiling": false,
+          "wall": false,
+          "opacity": 1
+        },
+        "camera": [
+          4.760714285714285,
+          4.162857142857142,
+          5.528571428571428
+        ],
+        "pose": {
+          "x": 0,
+          "y": 1.3199999999999998,
+          "pitch": 0,
+          "explode": 1,
+          "wheel": 0,
+          "suction": 0,
+          "thrust": 0,
+          "rearJet": 0,
+          "frontLift": 0,
+          "rearLift": 0,
+          "phase": 2,
+          "ground": "floor",
+          "contact": true,
+          "suspension": 0,
+          "degrees": 0
+        },
+        "selected": "body",
+        "configuration": "thrust",
+        "seatCount": 2,
+        "airflow": true,
+        "flowVisible": false,
+        "storage": {
+          "rear": true,
+          "auxiliary": false
+        },
+        "parts": 1515,
+        "assemblies": 17,
+        "cellCount": 512,
+        "reduced": false,
+        "renderer": {
+          "frame": 26,
+          "calls": 236,
+          "triangles": 769216,
+          "points": 0,
+          "lines": 506
+        }
+      }
+    },
+    {
+      "mode": "inverted",
+      "p": 0.5,
+      "state": {
+        "mode": "inverted",
+        "progress": 0.5,
+        "playing": false,
+        "inspection": null,
+        "stage": {
+          "ceiling": true,
+          "wall": false,
+          "opacity": 1
+        },
+        "camera": [
+          6.87307294331712,
+          0.41346352834143874,
+          8.987864618183929
+        ],
+        "pose": {
+          "x": -4.440892098500626e-16,
+          "y": 3.9299999999999997,
+          "pitch": 3.141592653589793,
+          "explode": 0,
+          "wheel": -4.054054054054055,
+          "suction": 1,
+          "thrust": 0,
+          "rearJet": 0,
+          "frontLift": 0,
+          "rearLift": 0,
+          "phase": 1,
+          "ground": "ceiling",
+          "contact": true,
+          "suspension": 0,
+          "degrees": 180
+        },
+        "selected": "aero",
+        "configuration": "thrust",
+        "seatCount": 2,
+        "airflow": true,
+        "flowVisible": true,
+        "storage": {
+          "rear": false,
+          "auxiliary": false
+        },
+        "parts": 1515,
+        "assemblies": 17,
+        "cellCount": 512,
+        "reduced": false,
+        "renderer": {
+          "frame": 29,
+          "calls": 224,
+          "triangles": 898494,
+          "points": 0,
+          "lines": 148
+        }
+      }
+    },
+    {
+      "mode": "wall",
+      "p": 0.5,
+      "state": {
+        "mode": "wall",
+        "progress": 0.5,
+        "playing": false,
+        "inspection": null,
+        "stage": {
+          "ceiling": false,
+          "wall": true,
+          "opacity": 1
+        },
+        "camera": [
+          -9.266105049120178,
+          9.03305252456009,
+          12.83269924900665
+        ],
+        "pose": {
+          "x": 2.83,
+          "y": 3.35,
+          "pitch": 1.5707963267948966,
+          "explode": 0,
+          "wheel": -2.2972972972972974,
+          "suction": 1,
+          "thrust": 0,
+          "rearJet": 0,
+          "frontLift": 0,
+          "rearLift": 0,
+          "phase": 1,
+          "ground": "wall",
+          "contact": true,
+          "suspension": 0,
+          "degrees": 90
+        },
+        "selected": "aero",
+        "configuration": "thrust",
+        "seatCount": 2,
+        "airflow": true,
+        "flowVisible": true,
+        "storage": {
+          "rear": false,
+          "auxiliary": false
+        },
+        "parts": 1515,
+        "assemblies": 17,
+        "cellCount": 512,
+        "reduced": false,
+        "renderer": {
+          "frame": 31,
+          "calls": 226,
+          "triangles": 898506,
+          "points": 0,
+          "lines": 246
+        }
+      }
+    },
+    {
+      "mode": "flight",
+      "p": 0.48,
+      "state": {
+        "mode": "flight",
+        "progress": 0.48,
+        "playing": false,
+        "inspection": null,
+        "stage": {
+          "ceiling": false,
+          "wall": false,
+          "opacity": 1
+        },
+        "camera": [
+          1.7938765801008854,
+          7.699180372343008,
+          21.885294277230802
+        ],
+        "pose": {
+          "x": -0.3598080000000001,
+          "y": 3.72,
+          "pitch": -3.141592653589793,
+          "explode": 0,
+          "wheel": -15.243762162162161,
+          "suction": 0,
+          "thrust": 0,
+          "rearJet": 0,
+          "frontLift": 0,
+          "rearLift": 0,
+          "phase": 2,
+          "ground": "floor",
+          "contact": false,
+          "suspension": 0,
+          "degrees": -180
+        },
+        "selected": "thrust",
+        "configuration": "rocket",
+        "seatCount": 1,
+        "airflow": true,
+        "flowVisible": false,
+        "storage": {
+          "rear": false,
+          "auxiliary": false
+        },
+        "parts": 1515,
+        "assemblies": 17,
+        "cellCount": 512,
+        "reduced": false,
+        "renderer": {
+          "frame": 33,
+          "calls": 159,
+          "triangles": 690738,
+          "points": 0,
+          "lines": 446
+        }
+      }
+    },
+    {
+      "mode": "flight",
+      "p": 1,
+      "state": {
+        "mode": "flight",
+        "progress": 1,
+        "playing": false,
+        "inspection": null,
+        "stage": {
+          "ceiling": false,
+          "wall": false,
+          "opacity": 1
+        },
+        "camera": [
+          1.7938765801008854,
+          7.699180372343008,
+          21.885294277230802
+        ],
+        "pose": {
+          "x": 6,
+          "y": 0.37,
+          "pitch": -6.283185307179586,
+          "explode": 0,
+          "wheel": -32.432432432432435,
+          "suction": 0,
+          "thrust": 0,
+          "rearJet": 0,
+          "frontLift": 0,
+          "rearLift": 0,
+          "phase": 5,
+          "ground": "floor",
+          "contact": true,
+          "suspension": -3.7009811090054706e-19,
+          "degrees": -360
+        },
+        "selected": "thrust",
+        "configuration": "rocket",
+        "seatCount": 1,
+        "airflow": true,
+        "flowVisible": false,
+        "storage": {
+          "rear": false,
+          "auxiliary": false
+        },
+        "parts": 1515,
+        "assemblies": 17,
+        "cellCount": 512,
+        "reduced": false,
+        "renderer": {
+          "frame": 35,
+          "calls": 159,
+          "triangles": 690738,
+          "points": 0,
+          "lines": 446
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "requests": []
+}

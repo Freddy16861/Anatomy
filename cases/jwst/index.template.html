@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>韦伯望远镜 — Fredgineer</title>
+  <link rel="icon" href="__FAVICON__">
+  <style>/*__CSS__*/</style>
+</head>
+<body>
+  <div class="page">
+    <!--__HEADER__-->
+    <main>
+      <section class="intro"><div><div class="eyebrow"><span class="signal"></span> JAMES WEBB SPACE TELESCOPE · 结构与原理研究</div><h1>折起来发射，<br>在 L2 <span>展开。</span></h1></div><div class="intro-note"><span class="small-caps">6.5 M · 5 LAYERS · 40 K</span><p>18 块金色镜片、网球场大小的五层遮阳罩，<br>以及让它们工作的展开、光路、热控与共相。<br>每个读数都来自页面里的计算模型。</p><a href="#sources" class="source-link">公开资料重建 · 模型与示意分开标注 <span>↗</span></a></div></section>
+      <section class="lab" aria-label="韦伯望远镜交互结构实验室">
+        <div class="stage-wrap">
+          <div class="stage-head"><span>FIG. 03 <b>JWST / OBSERVATORY</b></span><span class="stage-state"><i></i><span id="phase" role="status" aria-live="polite">发射与分离</span></span></div>
+          <div id="viewport" class="iso-stage" tabindex="0" role="group" aria-label="可旋转的韦伯望远镜三维模型，拖动旋转，滚轮缩放，点击部件查看系统。">
+            <canvas id="scene" aria-label="韦伯望远镜三维结构图"></canvas>
+            <div id="fallback" class="fallback" hidden><strong>当前浏览器无法启动三维图形</strong><p>请用支持 WebGL 2 的浏览器打开此页面。</p></div>
+            <div class="view-tools" aria-label="观察视角"><button data-view="iso" class="active" aria-label="三分之四视角">3/4</button><button data-view="front" aria-label="正对主镜">正面</button><button data-view="side" aria-label="侧视">侧视</button><button data-view="top" aria-label="俯视">俯视</button><button data-view="bottom" aria-label="从太阳一侧看">太阳侧</button><button id="fit" aria-label="复位视角">↺</button><button id="exit-focus" hidden aria-label="退出部件聚焦">整机</button></div>
+            <div id="event-card" class="stage-card" hidden><span id="event-date"></span><strong id="event-title"></strong><p id="event-detail"></p></div>
+            <div id="psf-panel" class="stage-card psf-card" hidden><span>星像 · 瞳面 FFT 实时计算</span><canvas id="psf" width="256" height="256" aria-label="由镜片误差计算得到的星像"></canvas><small id="psf-note"></small></div>
+            <div id="heat-panel" class="stage-card heat-card" hidden><span>一维辐射网络 · 层温</span><div id="heat-bars"></div><div class="layer-pick" role="group" aria-label="遮阳罩层数对比"><b>层数</b><button data-layers="1" aria-pressed="false">1</button><button data-layers="2" aria-pressed="false">2</button><button data-layers="3" aria-pressed="false">3</button><button data-layers="4" aria-pressed="false">4</button><button data-layers="5" aria-pressed="true">5</button></div><small id="heat-compare"></small></div>
+            <div id="orbit-labels" class="orbit-labels" hidden></div>
+            <div class="stage-caption"><span id="scene-tag">DEPLOYMENT / 展开</span><strong id="scene-title">折叠在火箭里，14 天后展开。</strong></div>
+          </div>
+          <div class="stage-foot"><span class="drag-hint"><span>⤢</span> 拖动旋转 · 滚轮缩放 · 点击部件</span><span id="part-count">载入模型</span></div>
+        </div>
+        <aside class="inspector"><div class="panel-head"><span class="small-caps">SYSTEM INDEX</span><div class="panel-actions"><span>八个系统</span><button id="system-reset" aria-label="退出聚焦并复原视角">↺ 复原</button></div></div><div id="systems" class="system-list"></div><div class="system-detail"><div class="detail-kicker" id="detail-source"></div><h2 id="detail-title"></h2><p id="detail-text"></p><p class="basis" id="detail-basis"></p></div><div class="explain-controls"><label class="flow-toggle"><input id="annotate" type="checkbox" checked>显示光路、热流与受照标记</label><small>金色：入射星光　彩色：进入所选仪器<br>箭头颜色：温度　红点：阳光可直射的冷侧部件</small></div></aside>
+      </section>
+      <section class="experiment" aria-labelledby="experiment-title"><div class="section-caption"><h2 id="experiment-title">选择一个实验</h2><span>SIX WAYS TO EXPLORE</span></div><div class="mode-grid" id="modes"></div>
+        <div class="playback"><button class="play-button" id="play" aria-label="播放动画"><span id="play-icon">▶</span><span id="play-label">播放</span></button><button class="replay-button" id="replay" aria-label="从头重播">↺</button><div class="timeline"><label for="progress" class="sr-only">动画进度</label><input id="progress" type="range" min="0" max="1000" value="0" step="1"><div class="timeline-labels"><span id="time">00.0</span><span id="progress-label"></span></div></div><label class="speed-label">速度<select id="speed" aria-label="播放速度"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label></div>
+        <div class="mode-panels">
+          <div data-panel="deploy"><div class="panel-label">跳到某一步（点击查看该步骤完成时）</div><div id="events" class="events"></div></div>
+          <div data-panel="optics" hidden><div class="optics-controls"><label for="lambda">观测波长 <b id="lambda-value"></b></label><input id="lambda" type="range" min="0" max="1000" value="400"><div class="lambda-scale"><span>0.6 µm</span><span>近红外</span><span>5 µm</span><span>中红外</span><span>28.5 µm</span></div><label for="instrument">接收仪器</label><select id="instrument" aria-label="选择仪器"></select><p id="lambda-note"></p></div></div>
+          <div data-panel="thermal" hidden><p class="panel-text" id="safe-range"></p><p class="panel-text">遮阳罩右上角可切换层数，比较 1–5 层时的冷侧温度。模型只有两个自由系数（朝阳面吸收率、层间侧漏），用 NASA 模型的两端温度 383 K / 36 K 校准；中间各层温度是模型输出，不是测量值。</p></div>
+          <div data-panel="align" hidden><p class="panel-text" id="align-detail"></p><p class="panel-text">每块镜片的初始误差（倾斜、离焦、高度差）由固定种子生成，属于示意；星像是用这些误差构造瞳面相位后做 256×256 傅里叶变换得到的，六芒星衍射纹来自六边形镜片边缘和副镜支杆遮挡。镜片位移在三维中放大约 4 万倍。</p></div>
+          <div data-panel="explode" hidden><p class="panel-text">展开后点选系统查看依据。遮阳罩层距在拆解时额外放大，便于看清五层结构。</p></div>
+          <div data-panel="orbit" hidden><div class="orbit-actions" role="group" aria-label="轨道视角"><button data-follow="none" class="chip-button" aria-pressed="true">日心全景</button><button data-follow="pair" class="chip-button" aria-pressed="false">跟随地球与 L2</button><button data-follow="craft" class="chip-button" aria-pressed="false">靠近韦伯</button></div><p class="panel-text">L2 距离按希尔球近似 r ≈ a·(μ/3)<sup>1/3</sup> 实时计算：a = 1 AU，μ =（地球 + 月球质量）/ 太阳质量，结果约 150 万 km。晕轨道距 L2 约 25–83 万 km、周期约 6 个月。L2 随地球一起绕太阳公转（一年一圈），所以整个“地球—L2”系统都在绕日转动；转移轨道和晕轨道画在随地球转动的坐标系里。地球自转轴倾斜 23.44° 并保持指向不变；自转速度为示意（每 4 秒一圈，真实为约 24 小时）。图中距离和大小都不按比例。</p></div>
+        </div>
+        <div class="experiment-info"><p id="mode-detail"></p><div class="metrics"><div><span id="m1-label"></span><strong id="m1"></strong></div><div><span id="m2-label"></span><strong id="m2"></strong></div><div><span id="m3-label"></span><strong id="m3"></strong></div><div><span id="m4-label"></span><strong id="m4"></strong></div></div></div>
+      </section>
+      <section class="specs" aria-labelledby="specs-title"><div class="section-caption"><h2 id="specs-title">关键参数</h2><span>PUBLISHED VALUES</span></div>
+        <dl class="spec-grid">
+          <div><dt>主镜口径</dt><dd>6.5 <small>m</small></dd><span>18 块 · 对边 1.32 m · 铍镀金</span></div>
+          <div><dt>集光面积</dt><dd>25.4 <small>m²</small></dd><span>约为哈勃的 6 倍</span></div>
+          <div><dt>波段</dt><dd>0.6–28.5 <small>µm</small></dd><span>可见光红端到中红外</span></div>
+          <div><dt>有效焦距</dt><dd>131.4 <small>m</small></dd><span>f/20 · 三反消像散</span></div>
+          <div><dt>遮阳罩</dt><dd>21.2 × 14.2 <small>m</small></dd><span>5 层 Kapton E · 50 / 25 µm</span></div>
+          <div><dt>温差</dt><dd>383 → 36 <small>K</small></dd><span>NASA 热模型的两端值</span></div>
+          <div><dt>促动器</dt><dd>132 <small>个</small></dd><span>步长约 10 nm · 行程 12.5 mm</span></div>
+          <div><dt>发射质量</dt><dd>约 6,200 <small>kg</small></dd><span>Ariane 5 · 2021-12-25</span></div>
+        </dl>
+      </section>
+      <section class="story" id="story" aria-label="滚动导览">
+        <div class="story-sticky"><div class="story-stage" id="story-stage"><span class="story-index" id="story-index">01 / 07</span></div></div>
+        <div class="story-steps">
+          <article data-step="deploy" data-p0="0" data-p1="0.05"><span>STEP 01</span><h3>发射时，它被收成一根“柱子”</h3><p>6.5 m 的主镜和 21 m 的遮阳罩都比 Ariane 5 整流罩（内径约 4.6 m）宽得多。主镜两翼向后折，副镜支架贴着主镜竖起，遮阳罩托架向上收拢。图中收拢姿态为示意，没有按整流罩尺寸校核。</p></article>
+          <article data-step="deploy" data-p0="0.05" data-p1="0.42"><span>STEP 02</span><h3>先放下托架，再抬起望远镜</h3><p>前后托架放下，伸展塔升高 1.22 m，把冷的光学部分和热的平台拉开。中段伸杆横向拉出薄膜，遮阳罩铺开到 21 m 长。</p></article>
+          <article data-step="deploy" data-p0="0.42" data-p1="1"><span>STEP 03</span><h3>五层张紧，镜翼合拢</h3><p>五层薄膜逐层张紧；副镜被推到主镜前方约 7 m；最后两侧镜翼转到位并锁定，结构展开在发射后第 14 天全部完成。</p></article>
+          <article data-step="thermal" data-p0="0.35" data-p1="0.7" data-view="side"><span>STEP 04</span><h3>一面 383 K，一面 36 K</h3><p>阳光几乎全被第 1 层挡下。层与层之间是真空，热只能辐射，而且大部分从张开的侧边逃到太空；每多一层，冷侧温度都会再降一截。</p></article>
+          <article data-step="optics" data-p0="0" data-p1="1"><span>STEP 05</span><h3>光从哪里走到仪器</h3><p>星光照到 25.4 m² 的主镜上，汇聚到副镜，再反射穿过主镜中心孔，经三镜和精调镜送进仪器舱的共用焦面。</p></article>
+          <article data-step="align" data-p0="0.12" data-p1="1"><span>STEP 06</span><h3>18 个星像变成一个</h3><p>刚开始，18 块镜片各自成像。逐步倾斜、叠加、调高度之后，它们的光同相叠加，形成带六芒衍射纹的单个星点。</p></article>
+          <article data-step="orbit" data-p0="0" data-p1="1"><span>STEP 07</span><h3>在 150 万公里外绕着 L2 转</h3><p>约 29.5 天到达 L2 附近，之后沿半年一圈的晕轨道运行。太阳、地球、月球始终在遮阳罩同一侧。</p></article>
+        </div>
+      </section>
+      <section class="notes" id="sources"><div class="note-heading"><span class="small-caps">BUILT FROM WHAT WE KNOW.</span><h2>有依据，也有边界。</h2></div><div class="note-body"><p><b>有依据：</b>镜片数量与尺寸、副镜直径、遮阳罩尺寸、层数、厚度与镀层、伸展塔行程、各展开步骤的日期与用时、校准七个步骤、仪器波段与像素尺度、L2 距离与晕轨道范围，来自 NASA、ESA、STScI JDox 与公开论文。</p><p><b>模型计算：</b>衍射极限、奈奎斯特波长、Strehl 比、层温（两端校准）、安全俯仰角范围、L2 距离公式、主镜到副镜的光线汇聚，都在页面中实时计算。</p><p><b>示意：</b>部件相对位置、桁架与折叠关节、薄膜折叠方式与层间距、展开过程中的运动速度、三镜之后的光线角度、镜片初始误差、转移轨道距离曲线与轨道形状。本页不是 NASA 官方作品。</p><div class="sources"><a href="https://science.nasa.gov/mission/webb/" target="_blank" rel="noopener noreferrer">01 / NASA Webb 任务页 <span>↗</span></a><a href="https://en.wikipedia.org/wiki/James_Webb_Space_Telescope_sunshield" target="_blank" rel="noopener noreferrer">02 / 遮阳罩参数汇总 <span>↗</span></a><a href="https://sci.esa.int/web/jwst/-/59659-jwsts-golden-mirror" target="_blank" rel="noopener noreferrer">03 / ESA：金色主镜 <span>↗</span></a><a href="https://arxiv.org/abs/2301.01779" target="_blank" rel="noopener noreferrer">04 / OTE 设计与在轨性能论文 <span>↗</span></a><a href="https://jwst-docs.stsci.edu/" target="_blank" rel="noopener noreferrer">05 / STScI JDox 仪器文档 <span>↗</span></a></div></div></section>
+    </main><footer><span>FREDGINEER / STRUCTURE IN MOTION</span><span>独立交互研究 · 非 NASA 官方作品</span><span>可离线浏览</span></footer>
+  </div>
+  <script>/*__JS__*/</script>
+</body>
+</html>

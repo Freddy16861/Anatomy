@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 650,
+      "reducedMotion": "no-preference",
+      "progress": 0.12082307692319155,
+      "inView": true,
+      "position": [
+        -9.194659099556901,
+        6.825184615382552,
+        0
+      ]
+    },
+    {
+      "width": 390,
+      "reducedMotion": "reduce",
+      "progress": 0.1201384615388054,
+      "inView": true,
+      "position": [
+        -9.203364541261582,
+        6.837507692301503,
+        0
+      ]
+    }
+  ],
+  "errors": []
+}

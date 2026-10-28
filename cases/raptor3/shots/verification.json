@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "checks": [
+    "engine built -0.00–3.10 m tall, 1.38 m across the exit; 572 parts, 288 draw calls",
+    "four preset views; section cut and cut-aware picking",
+    "six modes at representative stages; ignition and nozzle readouts match the pure model",
+    "nozzle controls drive the model (RVac separates at sea level; 40 % SL stays attached)",
+    "eight systems selectable; focus opens the exploded view",
+    "scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "theme toggle",
+    "390px mobile layout in all six modes, no horizontal overflow",
+    "offline export; reduced motion static until user plays",
+    "offline portfolio → Raptor 3 → portfolio"
+  ],
+  "initial": {
+    "mode": "exterior",
+    "progress": 0.05,
+    "playing": false,
+    "section": false,
+    "selected": "otp",
+    "params": {
+      "throttle": 1,
+      "nozzle": "sl"
+    },
+    "pose": {
+      "phase": 0,
+      "explode": 0,
+      "labels": 0,
+      "gimbal": [
+        0,
+        0
+      ],
+      "throttle": 0,
+      "spin": 0,
+      "flow": 0,
+      "cut": false
+    },
+    "camera": [
+      5.80814712539791,
+      3.7219961025249577,
+      8.573931470825487
+    ],
+    "target": [
+      0,
+      1.62,
+      0
+    ],
+    "stats": {
+      "parts": 572,
+      "elements": 61,
+      "rotors": 2,
+      "actuators": 2,
+      "cluster": {
+        "booster": 33,
+        "shipSL": 3,
+        "shipVac": 3
+      }
+    },
+    "render": {
+      "calls": 288,
+      "triangles": 538312
+    },
+    "reduced": false,
+    "inView": true,
+    "plume": false,
+    "labels": []
+  },
+  "errors": [],
+  "requests": []
+}

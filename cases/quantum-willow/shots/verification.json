@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "checks": [
+    "10997 parts, 428 lines, 656 attenuators, 105 qubits / 182 couplers, 211 draw calls; whole machine 244 cm tall",
+    "four preset views; half-section of the shields with cut-aware picking",
+    "seven modes at 23 stages; base temperature, cooling power, photon counts, qubit frequency and logical error readouts match the pure model",
+    "cooling, attenuation, drive and code controls drive the model (above threshold reported)",
+    "nine systems selectable; focus opens the right stage of the exploded view",
+    "scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "theme toggle",
+    "390px mobile layout in all seven modes, no horizontal overflow",
+    "offline export; reduced motion static until user plays",
+    "offline portfolio → Willow → portfolio"
+  ],
+  "initial": {
+    "stats": {
+      "parts": 10997,
+      "lines": 428,
+      "attenuators": 656,
+      "qubits": 105,
+      "couplers": 182,
+      "cans": 5,
+      "hemt": 18,
+      "impa": 18,
+      "flow": {
+        "helium": 512,
+        "beads": 10,
+        "noise": 40
+      },
+      "compare": {
+        "bigQubits": 1457,
+        "d": 27
+      }
+    },
+    "render": {
+      "calls": 211,
+      "triangles": 888282
+    }
+  },
+  "errors": [],
+  "requests": []
+}

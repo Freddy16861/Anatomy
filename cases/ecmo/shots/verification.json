@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "checks": [
+    "scene built (303 draw calls); console 602 × 328 mm incl. safety bar",
+    "seven modes at representative stages; bedside (4.66 L/min, -70 mmHg), fibre, VV recirculation, VA watershed and cannulation readouts match the pure model",
+    "eleven parts selectable plus the cart; focus opens the right view; half-sections; scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "labs: 19 Fr cannula → suck-down, ECCO2R 248 mL/min, clot shrinks the membrane; VV tips 1 cm → 36% recirculation; VA heart 3 L/min → right hand 79%, all from the pure model",
+    "six-step scroll story; step buttons jump into the lab",
+    "theme toggle",
+    "390px mobile layout in all seven modes and the story, no horizontal overflow",
+    "offline export; reduced motion static until the user plays",
+    "English page fully translated",
+    "offline portfolio → ECMO → portfolio"
+  ],
+  "initial": {
+    "mode": "bedside",
+    "progress": 0.05,
+    "playing": false,
+    "cut": false,
+    "selected": "fibers",
+    "phase": 0,
+    "camera": [
+      1.9331331097945517,
+      2.633133109794551,
+      2.5260211448299223
+    ],
+    "target": [
+      0.15,
+      0.85,
+      -0.35
+    ],
+    "render": {
+      "calls": 303,
+      "triangles": 201566
+    },
+    "reduced": false,
+    "inView": true,
+    "labels": [
+      "Cardiohelp 主机 · 约 12 kg",
+      "引流：右股静脉 25 Fr",
+      "回输：右颈内静脉 21 Fr"
+    ],
+    "readout": [
+      "3,200 rpm",
+      "-70 mmHg",
+      "200 / 182 mmHg",
+      "65% → 97%",
+      "15%",
+      "86%"
+    ],
+    "state": "4.66 L/min"
+  },
+  "errors": [],
+  "requests": []
+}

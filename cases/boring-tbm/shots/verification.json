@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "checks": [
+    "machine built: 12 cylinders, 6-segment rings, 7 gantries, shield Ø4.25 m, 211 draw calls",
+    "four preset views; section toggle opens shield and lining",
+    "five modes at representative stages; explode labels; cycle and porpoise readouts match the pure model",
+    "seven systems selectable; focus opens exploded view",
+    "scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "theme toggle",
+    "390px mobile layout in all five modes, no horizontal overflow",
+    "offline export; reduced motion static until user plays",
+    "offline portfolio → Prufrock → portfolio"
+  ],
+  "initial": {
+    "mode": "exterior",
+    "progress": 0.7,
+    "playing": false,
+    "section": false,
+    "selected": "cutter",
+    "pose": {
+      "phase": 2,
+      "explode": 0,
+      "spin": 5.6,
+      "flow": 0.4999999999999998,
+      "tMin": 12.683428775948462,
+      "labels": 0
+    },
+    "cycle": {
+      "tMin": 12.683428775948462,
+      "X": 2.0250000000000004,
+      "cyl": [
+        1.9750000000000005,
+        3.4750000000000005,
+        3.4750000000000005,
+        3.4750000000000005,
+        3.4750000000000005,
+        3.4750000000000005,
+        3.4750000000000005,
+        1.8750000000000004,
+        1.8750000000000004,
+        1.9750000000000005,
+        1.9750000000000005,
+        1.9750000000000005
+      ],
+      "erector": {
+        "angle": 4.188790204786391,
+        "r": 1.15,
+        "x": -6.7250000000000005,
+        "carry": {
+          "j": 1,
+          "k": 5
+        },
+        "active": true
+      },
+      "ringsComplete": 1,
+      "building": 2,
+      "muck": 28.727165010891987,
+      "muckT": 57.454330021783974
+    },
+    "camera": [
+      7.796387911534623,
+      5.294958485753566,
+      14.296387911534625
+    ],
+    "target": [
+      -6.5,
+      0,
+      0
+    ],
+    "stats": {
+      "parts": 602,
+      "segmentsPerRing": 6,
+      "cylinders": 12,
+      "gantries": 7,
+      "spokes": 6
+    },
+    "render": {
+      "calls": 211,
+      "triangles": 323844
+    },
+    "reduced": false,
+    "inView": true,
+    "labels": []
+  },
+  "errors": [],
+  "requests": []
+}

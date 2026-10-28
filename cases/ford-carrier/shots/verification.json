@@ -1,0 +1,146 @@
+{
+  "passed": true,
+  "checks": [
+    "ship 337.2 × 78.5 × 76.0 m; 1397 parts, 20 parked aircraft, 577 draw calls",
+    "four preset views; centreline section and cut-aware picking",
+    "29 stages across eight modes; launch, trap, deck-cycle and power readouts match the pure model",
+    "aircraft, weight, wind-over-deck and speed controls drive the launch, trap and power models",
+    "ten systems selectable; focus opens the exploded view",
+    "scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "theme toggle",
+    "390px mobile layout in all eight modes, no horizontal overflow",
+    "offline export; reduced motion static until user plays",
+    "offline portfolio → Ford carrier → portfolio"
+  ],
+  "initial": {
+    "mode": "exterior",
+    "progress": 0.05,
+    "playing": false,
+    "section": false,
+    "selected": "emals",
+    "params": {
+      "ac": "fa18e",
+      "load": 0.85,
+      "wod": 25,
+      "speed": 30
+    },
+    "pose": {
+      "mode": "exterior",
+      "p": 0.05,
+      "t": 0.7000000000000001,
+      "phase": 0,
+      "look": 0.05,
+      "water": 1
+    },
+    "camera": [
+      355.7439497859417,
+      157.41245891009552,
+      444.67993723242716
+    ],
+    "target": [
+      0,
+      8,
+      0
+    ],
+    "stats": {
+      "parts": 1397,
+      "stators": 184,
+      "alternators": 16,
+      "wires": 3,
+      "elevators": 3,
+      "awe": 11,
+      "aircraft": 12,
+      "hangarAircraft": 8,
+      "props": 4,
+      "dbr": 6,
+      "tris": 99257,
+      "actors": 18
+    },
+    "render": {
+      "calls": 577,
+      "triangles": 227187
+    },
+    "reduced": false,
+    "inView": true,
+    "sea": true,
+    "aircraft": [
+      {
+        "type": "fa18e",
+        "pos": [
+          51.7,
+          20,
+          7.87
+        ]
+      },
+      {
+        "type": "f35c",
+        "pos": [
+          52,
+          20,
+          -7.88
+        ]
+      },
+      {
+        "type": "fa18e",
+        "pos": [
+          -36.22,
+          20,
+          -3.01
+        ]
+      },
+      {
+        "type": "e2d",
+        "pos": [
+          -45.31,
+          20,
+          -14.84
+        ]
+      },
+      {
+        "type": "ea18g",
+        "pos": [
+          24,
+          20,
+          12.4
+        ]
+      },
+      {
+        "type": "fa18e",
+        "pos": [
+          24,
+          20,
+          2
+        ]
+      },
+      {
+        "type": "f35c",
+        "pos": [
+          -64,
+          20,
+          1.3
+        ]
+      },
+      {
+        "type": "fa18e",
+        "pos": [
+          -72,
+          20,
+          -10.6
+        ]
+      },
+      {
+        "type": "f35c",
+        "pos": [
+          -23,
+          20,
+          29.5
+        ]
+      }
+    ],
+    "labels": []
+  },
+  "errors": [],
+  "requests": []
+}

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 900" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9dfe2"/></linearGradient>
+    <linearGradient id="shellDark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd7db"/><stop offset="1" stop-color="#a9b5bb"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26323a"/><stop offset="1" stop-color="#131a1f"/></linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4a261"/><stop offset="1" stop-color="#d9772b"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+    <!-- head without face, centred on the screen -->
+    <g id="head">
+      <line x1="0" y1="-107" x2="0" y2="-83" stroke="#2b3137" stroke-width="3"/>
+      <circle cx="0" cy="-111" r="9" fill="url(#orange)" stroke="#2b3137" stroke-width="1.5"/>
+      <circle cx="-99" cy="1" r="18" fill="url(#shellDark)" stroke="#2b3137" stroke-width="2"/>
+      <circle cx="99" cy="1" r="18" fill="url(#shellDark)" stroke="#2b3137" stroke-width="2"/>
+      <rect x="-95" y="-83" width="190" height="166" rx="62" fill="url(#shell)" stroke="#2b3137" stroke-width="2.4"/>
+      <rect x="-73" y="-57" width="146" height="112" rx="44" fill="url(#screen)" stroke="#2b3137" stroke-width="2"/>
+      <path d="M-62 -40 q8 -12 24 -14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.18"/>
+    </g>
+    <g id="faceNeutral" filter="url(#glow)">
+      <rect x="-43" y="-23" width="24" height="34" rx="12" fill="#7fe3e3"/>
+      <rect x="19" y="-23" width="24" height="34" rx="12" fill="#7fe3e3"/>
+      <path d="M-13 27 q13 10 26 0" fill="none" stroke="#7fe3e3" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <g id="blush"><circle cx="-55" cy="23" r="7" fill="#f4a261" opacity="0.55"/><circle cx="55" cy="23" r="7" fill="#f4a261" opacity="0.55"/></g>
+    <g id="sand">
+      <ellipse cx="0" cy="18" rx="46" ry="12" fill="#e9dcc0" stroke="#0f1417" stroke-width="1.5"/>
+      <path d="M-30 16 L28 16 L28 -26 Z" fill="#cfe3b8" stroke="#0f1417" stroke-width="1.5" stroke-linejoin="round"/>
+      <circle cx="14" cy="-14" r="6.5" fill="url(#orange)" stroke="#0f1417" stroke-width="1.2"/>
+      <path d="M8 -6 q-10 12 -22 18" fill="none" stroke="#f4a261" stroke-width="1.5" stroke-dasharray="3 3"/>
+    </g>
+    <g id="bodyFront">
+      <ellipse cx="0" cy="231" rx="80" ry="12" fill="#2b3137" opacity="0.08"/>
+      <ellipse cx="0" cy="209" rx="44" ry="18" fill="url(#shellDark)" stroke="#2b3137" stroke-width="2"/>
+      <ellipse cx="0" cy="205" rx="20" ry="8" fill="#2b3137"/>
+      <path d="M-45 91 Q-45 77 -29 77 H29 Q45 77 45 91 L53 175 Q55 197 31 197 H-31 Q-55 197 -53 175 Z" fill="url(#shell)" stroke="#2b3137" stroke-width="2.2"/>
+      <rect x="-17" y="111" width="34" height="8" rx="4" fill="#cfd7db"/><rect x="-17" y="127" width="34" height="8" rx="4" fill="#cfd7db"/>
+      <circle cx="0" cy="160" r="6" fill="url(#orange)" stroke="#2b3137" stroke-width="1.2"/>
+      <path d="M-45 101 q-30 18 -34 50" fill="none" stroke="#2b3137" stroke-width="9" stroke-linecap="round"/><circle cx="-79" cy="155" r="12" fill="url(#shell)" stroke="#2b3137" stroke-width="2"/>
+      <path d="M45 101 q30 18 34 50" fill="none" stroke="#2b3137" stroke-width="9" stroke-linecap="round"/><circle cx="79" cy="155" r="12" fill="url(#shell)" stroke="#2b3137" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <rect width="1280" height="900" fill="#f7f6f2"/>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#2b3137">频道吉祥物「小推」 · 角色设定 v1</text>
+  <text x="40" y="82" font-size="16" fill="#6b757b">名字取自"推演"。屏幕是它的"脸"，也是它的"脑内沙盘"：平时显示表情，讲解时显示它在想的画面。</text>
+
+  <!-- views -->
+  <g transform="translate(40,110)">
+    <rect width="560" height="610" rx="16" fill="#fff" stroke="#d5dadc"/>
+    <text x="24" y="38" font-size="18" font-weight="bold" fill="#2b3137">正面 / 侧面</text>
+    <g transform="translate(170,250) scale(1.08)">
+      <use href="#bodyFront"/><use href="#head"/><use href="#faceNeutral"/><use href="#blush"/>
+    </g>
+    <!-- side view -->
+    <g transform="translate(420,250) scale(1.08)">
+      <ellipse cx="0" cy="231" rx="56" ry="10" fill="#2b3137" opacity="0.08"/>
+      <circle cx="0" cy="209" r="22" fill="url(#shellDark)" stroke="#2b3137" stroke-width="2"/><circle cx="0" cy="209" r="8" fill="#2b3137"/>
+      <rect x="-30" y="77" width="62" height="120" rx="18" fill="url(#shell)" stroke="#2b3137" stroke-width="2.2"/>
+      <path d="M0 101 q4 30 6 56" fill="none" stroke="#2b3137" stroke-width="9" stroke-linecap="round"/><circle cx="6" cy="160" r="12" fill="url(#shell)" stroke="#2b3137" stroke-width="2"/>
+      <line x1="-6" y1="-107" x2="-6" y2="-83" stroke="#2b3137" stroke-width="3"/><circle cx="-6" cy="-111" r="9" fill="url(#orange)" stroke="#2b3137" stroke-width="1.5"/>
+      <rect x="-62" y="-83" width="124" height="166" rx="56" fill="url(#shell)" stroke="#2b3137" stroke-width="2.4"/>
+      <path d="M52 -54 q16 54 0 108" fill="none" stroke="#131a1f" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="-4" cy="1" r="24" fill="url(#shellDark)" stroke="#2b3137" stroke-width="2"/><circle cx="-4" cy="1" r="10" fill="#eef1f2" stroke="#2b3137" stroke-width="1.5"/>
+    </g>
+    <text x="170" y="545" text-anchor="middle" font-size="15" fill="#2b3137">正面</text>
+    <text x="420" y="545" text-anchor="middle" font-size="15" fill="#2b3137">侧面</text>
+    <text x="280" y="580" text-anchor="middle" font-size="13" fill="#6b757b">比例：头约占全身 55%，头大身小显得可爱；靠一个轮子移动，不走路</text>
+  </g>
+
+  <!-- expressions -->
+  <g transform="translate(620,110)">
+    <rect width="620" height="610" rx="16" fill="#fff" stroke="#d5dadc"/>
+    <text x="24" y="38" font-size="18" font-weight="bold" fill="#2b3137">常用表情</text>
+
+    <g transform="translate(110,170) scale(.82)"><use href="#head"/>
+      <g filter="url(#glow)" fill="none" stroke="#7fe3e3" stroke-width="6" stroke-linecap="round"><path d="M-43 -2 q12 -18 24 0"/><path d="M19 -2 q12 -18 24 0"/></g>
+      <path d="M-18 20 q18 16 36 0" fill="none" stroke="#7fe3e3" stroke-width="3.5" stroke-linecap="round" filter="url(#glow)"/><use href="#blush"/></g>
+    <text x="110" y="290" text-anchor="middle" font-size="15" fill="#2b3137">开心</text>
+
+    <g transform="translate(310,170) scale(.82)"><use href="#head"/>
+      <g filter="url(#glow)" fill="#7fe3e3"><rect x="-35" y="-31" width="22" height="28" rx="11"/><rect x="25" y="-31" width="22" height="28" rx="11"/>
+      <circle cx="44" cy="32" r="3.5"/><circle cx="54" cy="24" r="3.5"/><circle cx="62" cy="14" r="3.5" opacity="0.9"/></g>
+      <path d="M-8 28 h16" stroke="#7fe3e3" stroke-width="3.5" stroke-linecap="round" filter="url(#glow)"/></g>
+    <text x="310" y="290" text-anchor="middle" font-size="15" fill="#2b3137">思考</text>
+
+    <g transform="translate(510,170) scale(.82)"><use href="#head"/>
+      <use href="#sand" transform="translate(0,4) scale(.95)"/></g>
+    <text x="510" y="290" text-anchor="middle" font-size="15" fill="#1f8a8a" font-weight="bold">闭眼想（屏幕变沙盘）</text>
+
+    <g transform="translate(110,440) scale(.82)"><use href="#head"/>
+      <g filter="url(#glow)" fill="none" stroke="#7fe3e3" stroke-width="5"><circle cx="-31" cy="-8" r="13"/><circle cx="31" cy="-8" r="13"/><ellipse cx="0" cy="28" rx="7" ry="8" stroke-width="3.5"/></g></g>
+    <text x="110" y="560" text-anchor="middle" font-size="15" fill="#2b3137">惊讶</text>
+
+    <g transform="translate(310,440) scale(.82)"><use href="#head"/>
+      <g filter="url(#glow)" fill="none" stroke="#ff8a75" stroke-width="5.5" stroke-linecap="round"><path d="M-43 -20 l22 22 M-21 -20 l-22 22"/><path d="M21 -20 l22 22 M43 -20 l-22 22"/>
+      <path d="M-21 30 l7 -7 l7 7 l7 -7 l7 7 l7 -7 l7 7" stroke-width="3.5" stroke-linejoin="round"/></g></g>
+    <text x="310" y="560" text-anchor="middle" font-size="15" fill="#2b3137">出错 / 猜错了</text>
+
+    <g transform="translate(510,440) scale(.82)"><use href="#head"/>
+      <g filter="url(#glow)"><rect x="-43" y="-27" width="24" height="34" rx="12" fill="#7fe3e3"/><rect x="19" y="-27" width="24" height="34" rx="12" fill="#7fe3e3"/>
+      <path d="M-20 16 h40 q0 20 -20 20 q-20 0 -20 -20z" fill="#7fe3e3"/></g><use href="#blush"/>
+      <g fill="#f4a261"><path d="M118 -70 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z"/><path d="M-120 -56 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3z"/></g></g>
+    <text x="510" y="560" text-anchor="middle" font-size="15" fill="#2b3137">明白了！</text>
+  </g>
+
+  <!-- rules -->
+  <g transform="translate(40,750)" fill="#2b3137">
+    <text font-size="18" font-weight="bold">配色与规则</text>
+    <g transform="translate(0,22)" font-size="13">
+      <rect width="30" height="30" rx="6" fill="#f4f6f7" stroke="#2b3137"/><text x="38" y="20">白色外壳</text>
+      <rect x="130" width="30" height="30" rx="6" fill="#1b242a" stroke="#2b3137"/><text x="168" y="20">深色屏幕</text>
+      <rect x="260" width="30" height="30" rx="6" fill="#7fe3e3" stroke="#2b3137"/><text x="298" y="20">青色发光（表情）</text>
+      <rect x="430" width="30" height="30" rx="6" fill="#e8833a" stroke="#2b3137"/><text x="468" y="20">橙色点缀（天线、按钮）</text>
+      <rect x="640" width="30" height="30" rx="6" fill="#ff8a75" stroke="#2b3137"/><text x="678" y="20">红色只用于"出错"</text>
+    </g>
+    <text y="88" font-size="14" fill="#6b757b">· 表情只靠屏幕上的发光图形表现，不画真实的嘴和鼻子；屏幕能切换成沙盘、文字、图像，跟着每期话题变。</text>
+    <text y="112" font-size="14" fill="#6b757b">· 正式视频里按 Anatomy 机械风格精修：外壳分缝、螺丝、屏幕边框、天线关节等细节，但整体轮廓和比例保持这一版。</text>
+  </g>
+</svg>

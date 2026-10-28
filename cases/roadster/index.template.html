@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Roadster — Fredgineer</title>
+  <link rel="icon" href="__FAVICON__">
+  <style>/*__CSS__*/</style>
+</head>
+<body>
+  <div class="page">
+    <!--__HEADER__-->
+    <main>
+      <section class="intro"><div><div class="eyebrow"><span class="signal"></span> TESLA ROADSTER · 新版原型研究</div><h1>拆开速度，<br>看见<span>结构。</span></h1></div><div class="intro-note"><span class="small-caps">UNDER THE SKIN.</span><p>从底板电池到冷气推进。<br>用一辆可以拆开、倒挂与翻转的立体模型，<br>探索 Roadster 的内部世界。</p><a href="#sources" class="source-link">公开资料重建 · 交互原理示意 <span>↗</span></a></div></section>
+      <section class="lab" aria-label="Roadster 交互结构实验室">
+        <div class="stage-wrap">
+          <div class="stage-head"><span>FIG. 01 <b>ROADSTER / STRUCTURE</b></span><span class="stage-state"><i></i><span id="phase" role="status" aria-live="polite">完整装配</span></span></div>
+          <div id="viewport" class="iso-stage" tabindex="0" role="group" aria-label="可旋转的 Roadster 三维模型，拖动旋转，滚轮缩放。使用视角按钮也可观察不同方向。">
+            <canvas id="scene" aria-label="Roadster 内部结构三维图"></canvas>
+            <div id="fallback" class="fallback" hidden><strong>当前浏览器无法启动三维图形</strong><p>请用支持 WebGL 2 的浏览器打开此页面。</p></div>
+            <div class="view-tools" aria-label="观察视角"><button data-view="iso" class="active" aria-label="三分之四视角">3/4</button><button data-view="top" aria-label="俯视">俯视</button><button data-view="side" aria-label="侧视">侧视</button><button data-view="bottom" aria-label="底部视角">底部</button><button id="fit" aria-label="复位视角">↺</button><button id="exit-focus" hidden aria-label="退出部件聚焦，返回整车">整车</button></div>
+            <div class="stage-caption"><span id="scene-tag">ASSEMBLY / 结构</span><strong id="scene-title">从整体，到每一个系统。</strong></div>
+          </div>
+          <div id="flow-key" class="flow-key" hidden></div><div class="stage-foot"><span class="drag-hint"><span>⤢</span> 拖动旋转 · 滚轮缩放 · 点击部件</span><span id="part-count">载入模型</span></div>
+        </div>
+        <aside class="inspector"><div class="panel-head"><span class="small-caps">SYSTEM INDEX</span><div class="panel-actions"><span>六个系统</span><button id="system-reset" aria-label="复原系统视图" title="退出聚焦并恢复整车">↺ 复原</button></div></div><div id="systems" class="system-list"></div><div class="system-detail"><div class="detail-kicker" id="detail-source"></div><h2 id="detail-title"></h2><p id="detail-text"></p><p class="basis" id="detail-basis"></p></div><div class="cutaway"><label class="toggle"><input type="checkbox" id="cutaway"><span class="switch"></span><span>剖视外壳</span></label><span>显露内部结构</span></div><div class="explain-controls"><label for="configuration">储气与座位配置</label><select id="configuration" aria-label="储气与座位配置"><option value="thrust">Thrust · 前排双座 / 后舱大气罐</option><option value="rocket">Rocket · 单座 / 双大气罐</option></select><label class="flow-toggle"><input id="airflow" type="checkbox" checked>显示气流与作用力</label><small>青蓝色：空气流动　金色：受力方向<br>气流路径与喷嘴时序为原理示意</small></div></aside>
+      </section>
+      <section class="experiment" aria-labelledby="experiment-title"><div class="section-caption"><h2 id="experiment-title">选择一个实验</h2><span>FOUR WAYS TO EXPLORE</span></div><div class="mode-grid" id="modes"></div>
+      <div class="playback"><button class="play-button" id="play" aria-label="播放动画"><span id="play-icon">▶</span><span id="play-label">播放实验</span></button><button class="replay-button" id="replay" aria-label="从头重播">↺</button><button class="restore-button" id="restore" disabled aria-label="复原整车">复原</button><div class="timeline"><label for="progress" class="sr-only">动画进度</label><input id="progress" type="range" min="0" max="1000" value="0" step="1"><div class="timeline-labels"><span id="time">00.0 / 04.5</span><span id="progress-label">完整装配</span></div></div><label class="speed-label">速度<select id="speed" aria-label="播放速度"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select></label></div>
+      <div class="experiment-info"><p id="mode-detail"></p><div class="metrics"><div><span>姿态角</span><strong id="angle">0<span>°</span></strong></div><div><span id="metric-label">展开程度</span><strong id="metric">0<span>%</span></strong></div><div><span>接触状态</span><strong id="contact">地面</strong></div></div></div></section>
+      <section class="notes" id="sources"><div class="note-heading"><span class="small-caps">BUILT FROM WHAT WE KNOW.</span><h2>有依据，也有边界。</h2></div><div class="note-body"><p>参考 2026 年 10 月新版 Roadster 原型的公开展示。电池分区、后双电机、座舱及压力罐参考现场资料；精确几何、风机布局、悬架与管路均为示意。不同配置的功能在此合并解释，不代表一款已确认的量产配置。</p><p>电芯为缩减阵列，动画轨迹与时长经过设计。页面读数只描述本模型，不是实车测量或工程仿真。</p><div class="sources"><a href="https://evwire.com/p/tesla-roadster-deep-dive-battery-drive-unit-ui-video-explained" target="_blank" rel="noopener noreferrer">01 / 现场剖切与部件展示 <span>↗</span></a><a href="https://www.motortrend.com/news/first-look-2028-tesla-roadster-performance-thrust-rocket" target="_blank" rel="noopener noreferrer">02 / 原型结构与工程师采访 <span>↗</span></a><a href="https://www.tesla.com/roadster" target="_blank" rel="noopener noreferrer">03 / Tesla Roadster 官方入口 <span>↗</span></a></div></div></section>
+    </main><footer><span>FREDGINEER / STRUCTURE IN MOTION</span><span>独立交互研究 · 非 Tesla 官方作品</span><span id="offline">可离线浏览 ↗</span></footer>
+  </div>
+  <script>/*__JS__*/</script>
+</body>
+</html>

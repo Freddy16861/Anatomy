@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "checks": [
+    "board 36.0 × 26.0 cm; 1244 parts, 13328 bumps, 224 HBM layers, 91 draw calls",
+    "four preset views; section cut and cut-aware picking",
+    "seven modes at 22 stages; HBM, roofline and coolant readouts match the pure model",
+    "lab: model size, precision and batch drive the roofline; cooling: power and ΔT drive the flow",
+    "nine systems selectable; focus opens the exploded view",
+    "scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "theme toggle",
+    "390px mobile layout in all seven modes, no horizontal overflow",
+    "offline export; reduced motion static until user plays",
+    "offline portfolio → Rubin → portfolio"
+  ],
+  "initial": {
+    "mode": "exterior",
+    "progress": 0.05,
+    "playing": false,
+    "section": false,
+    "cutZ": 100,
+    "selected": "hbm",
+    "params": {
+      "modelB": 1000,
+      "prec": "fp4",
+      "batch": 8,
+      "power": 1800,
+      "dT": 10
+    },
+    "pose": {
+      "mode": "exterior",
+      "p": 0.05,
+      "phase": 0,
+      "explode": {
+        "coldplate": 0,
+        "lid": 0,
+        "hbm": 0,
+        "compute": 0,
+        "io": 0,
+        "interposer": 0,
+        "substrate": 0,
+        "cpu": 0,
+        "board": 0
+      },
+      "hbmSpread": 0,
+      "plate": 0,
+      "lid": 0,
+      "ghost": 0,
+      "zoom": 0,
+      "cut": 0,
+      "labels": 0,
+      "flow": null,
+      "lab": null,
+      "thermal": null,
+      "tray": 0,
+      "show": 0
+    },
+    "camera": [
+      28.630759417353655,
+      37.26562859531462,
+      47.21793236225608
+    ],
+    "target": [
+      0,
+      1,
+      -0.5
+    ],
+    "stats": {
+      "parts": 1244,
+      "bumps": 13328,
+      "hbmLayers": 224,
+      "hbmStacks": 16,
+      "dies": 4,
+      "ioDies": 4,
+      "socamm": 8,
+      "flow": {
+        "data": 406,
+        "coolant": 494,
+        "paths": 70,
+        "loops": 3
+      },
+      "rack": {
+        "compute": 18,
+        "switch": 9,
+        "power": 6
+      }
+    },
+    "render": {
+      "calls": 91,
+      "triangles": 1025912
+    },
+    "reduced": false,
+    "inView": true,
+    "visible": {
+      "board": true,
+      "rack": false,
+      "compare": false,
+      "coldplate": true,
+      "lid": true
+    },
+    "labels": [
+      "Rubin GPU ×2",
+      "Vera CPU · 88 核",
+      "SOCAMM2 内存条 ×8",
+      "NVLink 背板连接器",
+      "冷却液接头"
+    ]
+  },
+  "errors": [],
+  "requests": []
+}

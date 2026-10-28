@@ -1,0 +1,20 @@
+{
+  "name": "fredgineer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check-cases.mjs",
+    "qa:roadster": "node cases/roadster/tests/qa.mjs",
+    "qa:portfolio": "node scripts/qa-portfolio.mjs",
+    "qa:cases": "node scripts/check-cases.mjs --browser",
+    "capture:roadster": "node cases/roadster/tests/qa.mjs --first --cover",
+    "check:i18n": "node scripts/check-i18n.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.186.1"
+  }
+}

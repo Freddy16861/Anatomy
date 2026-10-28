@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "home, 17 real cases, shared F brand, favicon, desktop layout",
+    "3840px native cover, sufficient pixels at 2560px viewport / 2× DPI",
+    "home theme",
+    "home → Roadster → home",
+    "directory case URL",
+    "home → 世界模型 → home, theme toggle",
+    "source files not publicly served",
+    "390px home/case layout and back navigation",
+    "offline home/case navigation and independent export, zero network requests"
+  ],
+  "errors": []
+}

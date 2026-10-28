@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="世界模型的小白讲解：背答案的机器人一换情况就接不住球，脑子里有“小世界”的小推能先演一遍，没见过的情况也能接住。">
+  <title>世界模型 — Fredgineer</title>
+  <link rel="icon" href="__FAVICON__">
+  <style>/*__CSS__*/</style>
+</head>
+<body>
+  <div class="page">
+    <!--__HEADER__-->
+    <main class="wm-page">
+      <section class="wm-intro">
+        <div class="eyebrow"><span class="signal"></span> AI 原理 · 世界模型</div>
+        <h1>先在脑子里，演一遍。</h1>
+        <p>世界模型，就是 AI 脑子里的一个“小世界”：它懂这个世界的规律，所以能先在里面演一遍“接下来会发生什么”。<br>和“背答案”不一样：背答案只记住一道题，情况一变就不灵；小世界没见过的情况也能推出来。看小推怎么接住球。</p>
+      </section>
+      <div class="iso" data-theme="light" id="wm-iso"><!--__FIGURE__--></div>
+      <section class="wm-notes" id="sources">
+        <h2>有依据，也有边界。</h2>
+        <p>球的运动是真实物理：滚动的实心球从高 h 处滚下，速度 v = √(10gh/7)；离开台口后做抛体运动；撞到透明挡板时，竖直速度不变，水平速度按 0.55 的弹性系数反向。小推的“小世界”用的就是同一套规律，所以能提前演出球会落在哪。</p>
+        <p>这是对世界模型的最简化示意：真实的世界模型（比如论文里的模型）是从大量画面里自己学出规律的，规模也大得多；这里的规律是直接写好的，“它是怎么学会的”留到以后再讲。“闭上眼先在小世界里试”对应论文里的“在梦里练习”。重力、尺寸和速度是为了看得清而选的示意比例。</p>
+        <div class="sources">
+          <a href="https://arxiv.org/abs/1803.10122" target="_blank" rel="noopener noreferrer">01 / Ha &amp; Schmidhuber《World Models》(2018) <span>↗</span></a>
+          <a href="https://arxiv.org/abs/1912.01603" target="_blank" rel="noopener noreferrer">02 / Hafner 等《Dream to Control》(Dreamer, 2020) <span>↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer><span>FREDGINEER / IDEAS IN MOTION</span><span>独立交互研究 · 原理示意</span><span>可离线浏览</span></footer>
+  </div>
+  <script type="module">/*__JS__*/</script>
+</body>
+</html>

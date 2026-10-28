@@ -1,0 +1,92 @@
+/* 世界模型案例：屏幕、沙盘与控制条。颜色都是令牌，明暗两套。 */
+.iso { --wm-glass: #18232a; --wm-glass-edge: #2a3a42; --wm-glow: #6fdcdc; --wm-dim: rgba(111, 220, 220, .42); --wm-warn: #ff8a75; --wm-cavity: #4c575c; --wm-accent: #e8833a; }
+.iso[data-theme="dark"] { --wm-glass: #0d1418; --wm-glass-edge: #1f2c33; --wm-glow: #7fe3e3; --wm-dim: rgba(127, 227, 227, .4); --wm-warn: #ff8a75; --wm-cavity: #0c1114; --wm-accent: #f09a55; }
+.wm-glass { fill: var(--wm-glass); stroke: var(--wm-glass-edge); stroke-width: .4; }
+.wm-glow, .wm-warn, .wm-dim { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.wm-glow { stroke: var(--wm-glow); stroke-width: .7; }
+.wm-warn { stroke: var(--wm-warn); stroke-width: .7; }
+.wm-dim { stroke: var(--wm-dim); stroke-width: .5; stroke-dasharray: 1.2 1; }
+.wm-thick { stroke-width: 1.1; }
+.wm-fill { fill: var(--wm-glow); }
+.wm-dot { fill: var(--wm-glow); }
+.wm-ring { fill: none; stroke: var(--wm-warn); stroke-width: .5; }
+.wm-sheen { fill: none; stroke: #fff; stroke-opacity: .12; stroke-width: .7; stroke-linecap: round; }
+.wm-cavity { fill: var(--wm-cavity); }
+/* Orange parts keep the kit's four-tone shading: only the tone tokens change. */
+.wm-accent, .wm-ball { --anatomy-paper: #e8833a; --anatomy-face: #f19a55; --anatomy-top: #f6ad6d; --anatomy-shade-0: #c4652a; --anatomy-shade-1: #d2702f; --anatomy-shade-2: #de7b35; --anatomy-shade-3: #ea893f; --anatomy-lit-top: #f8b97c; --anatomy-lit-shade: #e0803a; }
+.iso[data-theme="dark"] .wm-accent, .iso[data-theme="dark"] .wm-ball { --anatomy-paper: #c96a2a; --anatomy-face: #d7793a; --anatomy-top: #e08a4a; --anatomy-shade-0: #9c4f1e; --anatomy-shade-1: #aa5823; --anatomy-shade-2: #b86229; --anatomy-shade-3: #c46c30; --anatomy-lit-top: #eb9a5c; --anatomy-lit-shade: #c87036; }
+.wm-face { transition: none; }
+.wm-acrylic .iso-fill, .wm-acrylic .iso-shade, .wm-acrylic .iso-top { fill-opacity: .16; }
+.wm-screen-text { fill: var(--wm-glow); font: 3.4px "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wm-svg { overflow: visible; }
+
+.wm-main { max-width: 820px; margin: 24px auto; padding: 0 16px; }
+.wm-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0 6px; }
+.wm-controls button { font: 12px/1 "Microsoft YaHei", "PingFang SC", sans-serif; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--anatomy-faint); background: transparent; color: inherit; cursor: pointer; }
+.wm-controls button[aria-pressed="true"] { background: var(--anatomy-strong); color: var(--anatomy-card); border-color: transparent; }
+.wm-controls button:disabled { opacity: .35; cursor: default; }
+.wm-controls button[hidden] { display: none; }
+.wm-controls .wm-primary { background: var(--anatomy-strong); color: var(--anatomy-card); border-color: transparent; font-weight: 600; }
+.wm-steps { display: inline-flex; gap: 6px; padding: 0 4px; }
+.wm-steps i { width: 7px; height: 7px; border-radius: 50%; background: var(--anatomy-faint); }
+.wm-steps i[data-on] { background: var(--anatomy-strong); }
+.wm-free { display: flex; flex-wrap: wrap; gap: 8px; }
+.wm-free[hidden] { display: none; }
+
+/* Everything in one view: the bench on the left, the controls, the screen and the note on the right. */
+.wm-layout { display: grid; grid-template-columns: minmax(0, 1fr) clamp(260px, 30%, 330px); gap: 18px; align-items: center; }
+.wm-layout .iso-stage { min-width: 0; }
+.wm-layout .wm-svg { display: block; width: 100%; height: auto; max-height: max(320px, calc(100vh - 300px)); }
+.wm-side { display: flex; flex-direction: column; gap: 14px; }
+.wm-side .wm-controls { margin: 0; }
+.wm-zoom { margin: 0; }
+.wm-zoom svg { display: block; width: min(100%, max(180px, calc((100vh - 540px) * 1.25))); height: auto; margin: 0 auto; }
+.wm-zoom-edge { fill: none; stroke: var(--anatomy-lo); stroke-width: .5; }
+.wm-zoom figcaption { margin-top: 5px; font: 10px/1.3 "Microsoft YaHei", "PingFang SC", sans-serif; letter-spacing: .5px; color: var(--anatomy-muted); text-align: center; }
+.wm-note { margin: 0; min-height: 5.4em; font: 15px/1.75 "Microsoft YaHei", "PingFang SC", sans-serif; color: var(--anatomy-text); }
+@media (max-width: 860px) {
+  .wm-layout { grid-template-columns: 1fr; gap: 10px; }
+  .wm-layout .wm-svg { max-height: none; }
+  .wm-zoom svg { width: 100%; }
+  .wm-side { display: grid; grid-template-columns: 1fr; }
+  .wm-zoom { width: min(70%, 320px); margin: 0 auto; }
+}
+@media (max-width: 560px) {
+  .iso-stage { overflow: hidden; }
+  .wm-layout .wm-svg { width: 116%; margin: 0 -8%; }
+  .wm-note { font-size: 14px; min-height: 0; }
+}
+
+/* 作品集页面外壳（品牌头部与返回导航由构建注入） */
+:root { --paper: #f4f3ee; --ink: #232625; --muted: #7a7e78; --line: #d8dad2; --accent: #c4492f; font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; color: var(--ink); background: var(--paper); }
+body.wm-dark { --paper: #121515; --ink: #e4e6e2; --muted: #8b918d; --line: #2c3231; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); }
+a { color: inherit; text-decoration: none; }
+.page { max-width: 1320px; margin: auto; padding: 0 4vw; }
+.masthead { height: 91px; display: flex; align-items: center; border-bottom: 1px solid var(--line); gap: 20px; }
+.brand { display: flex; align-items: center; gap: 14px; font-size: 13px; letter-spacing: 2px; font-weight: 750; }
+.brand-sub { letter-spacing: 1px; font-size: 11px; font-weight: 400; color: var(--muted); }
+.theme-button { margin-left: 18px; background: none; border: 1px solid var(--line); border-radius: 50%; height: 35px; width: 35px; font-size: 23px; font-weight: 300; color: var(--ink); cursor: pointer; }
+.wm-page { padding: 16px 0 20px; }
+.wm-intro { margin: 0 0 16px; display: grid; grid-template-columns: auto 1fr; gap: 6px 36px; align-items: end; }
+.wm-intro .eyebrow { grid-column: 1 / -1; }
+.wm-intro .eyebrow { font-size: 11px; letter-spacing: 2px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+.wm-intro .signal { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); display: inline-block; }
+.wm-intro h1 { font-size: clamp(28px, 3.4vw, 40px); line-height: 1.15; margin: 6px 0 0; letter-spacing: 1px; }
+.wm-intro p { max-width: 640px; font-size: 14px; line-height: 1.75; color: var(--muted); margin: 0; }
+@media (max-width: 760px) { .wm-intro { grid-template-columns: 1fr; } }
+#wm-iso { background: transparent; }
+#wm-iso .iso-plate { margin: 0; }
+.wm-notes { border-top: 1px solid var(--line); margin-top: 34px; padding-top: 22px; display: grid; gap: 10px; }
+.wm-notes h2 { font-size: 20px; margin: 0 0 4px; }
+.wm-notes p { margin: 0; font-size: 13.5px; line-height: 1.8; color: var(--muted); max-width: 820px; }
+.wm-notes .sources { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 6px; font-size: 12px; }
+.wm-notes .sources a:hover { color: var(--accent); }
+footer { border-top: 1px solid var(--line); margin-top: 30px; padding: 21px 0 27px; display: flex; justify-content: space-between; gap: 12px; font: 9px Consolas, "Microsoft YaHei", monospace; color: var(--muted); letter-spacing: .5px; }
+@media (max-width: 760px) {
+  .brand { font-size: 11px; gap: 10px; }
+  .brand-sub { display: none; }
+  .theme-button { margin-left: auto; }
+  footer { flex-wrap: wrap; }
+}

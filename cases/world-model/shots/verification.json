@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "checks": [
+    "165 parts, 28 lenses, 258 draw calls",
+    "four preset views of the Ojai",
+    "six modes at 19 stages; point cloud, occlusion, prediction and outcome readouts match the pure model",
+    "controls: sensor toggles, CEM samples/iterations, time, weather, layout and action drive the model (snow fails → tuned passes; hold collides)",
+    "eight systems selectable; focus opens the exploded suite",
+    "scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "theme toggle",
+    "390px mobile layout in all six modes, no horizontal overflow",
+    "offline export; reduced motion static until user plays",
+    "offline portfolio → world model → portfolio"
+  ],
+  "initial": {
+    "mode": "exterior",
+    "progress": 0.05,
+    "playing": false,
+    "selected": "roof",
+    "params": {
+      "show": {
+        "camera": true,
+        "lidar": true,
+        "radar": true
+      },
+      "samples": 96,
+      "iters": 6,
+      "time": "noon",
+      "weather": "sunny",
+      "event": "none",
+      "yieldMode": "plan"
+    },
+    "pose": {
+      "mode": "exterior",
+      "p": 0.05,
+      "phase": 0,
+      "explode": 0,
+      "labels": 0,
+      "zoom": 0,
+      "pods": 0,
+      "t": 0,
+      "sweep": 0,
+      "fov": {
+        "camera": 0,
+        "lidar": 0,
+        "radar": 0
+      },
+      "cloud": 0,
+      "boxes": 0,
+      "tracks": 0,
+      "slow": 0,
+      "futures": 0,
+      "plan": 0,
+      "truth": 0,
+      "scene": false
+    },
+    "ego": [
+      0,
+      0,
+      0
+    ],
+    "camera": [
+      5.302969823397029,
+      3.7014849116985147,
+      6.026102072042078
+    ],
+    "target": [
+      0,
+      1.05,
+      0
+    ],
+    "stats": {
+      "parts": 165,
+      "lenses": 28
+    },
+    "cloud": 0,
+    "outcome": {
+      "gap": 3.146988936374804,
+      "who": "ped",
+      "at": 6,
+      "collide": false
+    },
+    "hold": {
+      "gap": -3.01513889172805,
+      "who": "car-b",
+      "at": 3.9,
+      "collide": true
+    },
+    "render": {
+      "calls": 258,
+      "triangles": 160776
+    },
+    "reduced": false,
+    "inView": true,
+    "labels": [],
+    "agents": []
+  },
+  "sensors": 23,
+  "errors": [],
+  "requests": []
+}

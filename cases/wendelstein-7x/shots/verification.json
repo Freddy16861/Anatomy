@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "checks": [
+    "2172 parts: 50 + 20 coils, 254 ports, 890 target elements; 403 draw calls; footprint 21.2 m (with ports and ducts), 9.1 m tall incl. legs and ducts",
+    "four preset views; outer-vessel section with cut-aware picking",
+    "seven modes at 23 stages; drift time, island count, Biot–Savart field, ISS04 confinement and port count read from the pure model",
+    "configuration, coil current, power, density, field and wave mode drive the model (X2 cut-off, off-resonance, divertor overload)",
+    "ten systems selectable; focus opens the right stage of the exploded view",
+    "scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "theme toggle",
+    "390px mobile layout in all seven modes, no horizontal overflow",
+    "offline export; reduced motion static until user plays",
+    "offline portfolio → W7-X → portfolio"
+  ],
+  "initial": {
+    "stats": {
+      "parts": 2172,
+      "npc": 50,
+      "planar": 20,
+      "ports": 254,
+      "divertorEls": 890,
+      "pads": 300,
+      "tiles": 0,
+      "modules": 5,
+      "flow": {
+        "drift": 120,
+        "beads": 520,
+        "beams": 2,
+        "heat": 320
+      },
+      "compare": {
+        "machines": 4
+      }
+    },
+    "render": {
+      "calls": 403,
+      "triangles": 839396
+    }
+  },
+  "errors": [],
+  "requests": []
+}

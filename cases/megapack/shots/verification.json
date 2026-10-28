@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "checks": [
+    "unit built to datasheet size 8.80 × 2.79 × 1.66 m: 24 modules, 8,064 cells, 10 doors, 26 vents, 12 sparkers; site 104 units / 26 transformers; 322 draw calls",
+    "four preset views; section toggle opens doors and module lids",
+    "six modes at representative stages; work, grid and safety readouts match the pure model",
+    "configuration and ambient controls drive the thermal model (compressor when hot, heater when cold)",
+    "eight systems selectable; focus opens exploded view",
+    "scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "theme toggle",
+    "390px mobile layout in all six modes, no horizontal overflow",
+    "offline export; reduced motion static until user plays",
+    "offline portfolio → Megapack → portfolio"
+  ],
+  "initial": {
+    "mode": "exterior",
+    "progress": 0.62,
+    "playing": false,
+    "section": false,
+    "selected": "modules",
+    "params": {
+      "config": "4h",
+      "ambient": 25
+    },
+    "pose": {
+      "phase": 1,
+      "doors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.9392499999999999,
+        0.6835937499999997,
+        0.35199999999999987,
+        0.08115625000000015
+      ],
+      "fans": 1,
+      "explode": 0,
+      "trays": 0,
+      "labels": 0
+    },
+    "camera": [
+      8.685236469044415,
+      5.38582689002115,
+      12.407480670063451
+    ],
+    "target": [
+      0,
+      1.25,
+      0
+    ],
+    "stats": {
+      "parts": 25849,
+      "modules": 24,
+      "cells": 8064,
+      "doors": 10,
+      "fans": 8,
+      "vents": 26,
+      "sparkers": 12,
+      "site": {
+        "units": 104,
+        "transformers": 26
+      }
+    },
+    "render": {
+      "calls": 322,
+      "triangles": 102736
+    },
+    "reduced": false,
+    "inView": true,
+    "labels": []
+  },
+  "errors": [],
+  "requests": []
+}

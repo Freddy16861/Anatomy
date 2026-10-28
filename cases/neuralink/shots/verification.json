@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "checks": [
+    "head scene built (39 draw calls); implant spans 24.0 mm with its ears",
+    "six modes at representative stages; surgery, insert and record readouts match the pure model",
+    "six layers selectable; focus opens the exploded view; half-section; scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "decoder lab: 85 % retraction → 4.1 BPS, fresh implant → 8.2 BPS, both from the pure model",
+    "six-step scroll story; step buttons jump into the lab",
+    "theme toggle",
+    "390px mobile layout in all six modes and the story, no horizontal overflow",
+    "offline export; reduced motion static until the user plays",
+    "offline portfolio → Neuralink → portfolio"
+  ],
+  "initial": {
+    "mode": "exterior",
+    "progress": 0.62,
+    "playing": false,
+    "cut": false,
+    "selected": "cap",
+    "phase": 3,
+    "camera": [
+      0.521271529111952,
+      0.1937086116447807,
+      0.5396423902764301
+    ],
+    "target": [
+      0.012,
+      -0.01,
+      0.01
+    ],
+    "render": {
+      "calls": 39,
+      "triangles": 333554
+    },
+    "reduced": false,
+    "inView": true,
+    "labels": [
+      "N1 植入体 · 23 mm",
+      "运动皮层 · 手部区"
+    ],
+    "readout": [
+      "23 × 8 mm",
+      "1,024 / 64 根",
+      "16 个",
+      "4 mm",
+      "中央前回 · 手部区"
+    ]
+  },
+  "errors": [],
+  "requests": []
+}
