@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "checks": [
+    "scene built (259 draw calls); covers 187 × 234 × 217 cm, bore 70 cm",
+    "seven modes at 37 stages; noise, Larmor 123.22 MHz, table travel, gradient, Bloch Mz/Mxy, k-space lines and fringe-field readouts match the pure model",
+    "twelve parts selectable; focus opens the exploded view; half-section; scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "contrast lab: T1/T2/FLAIR/STIR presets give the model signals; FLAIR and STIR notes appear",
+    "k-space lab: R = 2 keeps 64 lines and 50 % time, parallel imaging SNR 63 %, centre/motion/0.55 T views",
+    "six-step scroll story; step buttons jump into the lab",
+    "theme toggle",
+    "390px mobile layout in all seven modes and the story, no horizontal overflow",
+    "offline export; reduced motion static until the user plays",
+    "English page fully translated",
+    "offline portfolio → MRI → portfolio"
+  ],
+  "initial": {
+    "mode": "scan",
+    "progress": 0.04,
+    "playing": false,
+    "cut": false,
+    "selected": "coils",
+    "phase": 0,
+    "camera": [
+      4.840961647293152,
+      3.470480823646576,
+      5.983009729657811
+    ],
+    "target": [
+      0,
+      1.05,
+      0.9
+    ],
+    "render": {
+      "calls": 259,
+      "triangles": 443248
+    },
+    "reduced": false,
+    "inView": true,
+    "labels": [
+      "Select&GO 触摸屏",
+      "70 cm 孔洞",
+      "2.894 T，一直开着"
+    ],
+    "readout": [
+      "2.894 T",
+      "123.22 MHz",
+      "0.00 m",
+      "—",
+      "0 / 128 行",
+      "8.4 kW"
+    ],
+    "state": "62.9 dB(A)"
+  },
+  "errors": [],
+  "requests": []
+}

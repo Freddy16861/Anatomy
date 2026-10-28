@@ -197,4 +197,14 @@ export const cases = [{
   template: 'cases/ecmo/index.template.html',
   check: 'cases/ecmo/tests/check.mjs', qa: 'cases/ecmo/tests/qa.mjs',
   defines: { __STUDIO_HDR__: { file: 'assets/studio_small_09_1k.hdr', encoding: 'base64' } }
+}, {
+  id: 'mri-vida', title: '核磁共振 MRI', subtitle: '让身体里的氢原子，唱一首 123 MHz 的歌。', headerTag: '超导磁体、梯度与射频',
+  category: '医疗设备', year: '2026', number: '019',
+  description: 'Siemens Healthineers MAGNETOM Vida 3 T。拆开一层套一层的“保温瓶”，看 4.2 K 液氦里的超导线圈、会咚咚作响的梯度线圈和 16 根铜条的射频鸟笼；跟着一次头部扫描，看氢核被推倒又立起来、回波填满 k 空间、傅里叶变换出一张脑切面，再看磁场为什么能把钢瓶吸进孔洞。',
+  tags: ['扫描全过程与爆炸拆解', '真实 FFT 的 k 空间实验', '对比度、杂散磁场与安全'],
+  cover: 'cases/mri-vida/assets/cover.webp', coverWidth: 3840, coverHeight: 1800,
+  entry: 'cases/mri-vida/src/main.js', css: 'cases/mri-vida/src/style.css',
+  template: 'cases/mri-vida/index.template.html',
+  check: 'cases/mri-vida/tests/check.mjs', qa: 'cases/mri-vida/tests/qa.mjs',
+  defines: { __STUDIO_HDR__: { file: 'assets/studio_small_09_1k.hdr', encoding: 'base64' } }
 }];

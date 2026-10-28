@@ -179,5 +179,12 @@ export default {
   "床旁运行与爆炸拆解": "Bedside run and exploded views",
   "泵曲线与膜肺气体交换": "Pump curves and membrane gas exchange",
   "VV / VA 与插管上机": "VV / VA and cannulation",
-  "离心泵、膜肺与插管": "Pump, membrane and cannulas"
+  "离心泵、膜肺与插管": "Pump, membrane and cannulas",
+  "核磁共振 MRI": "MRI Scanner",
+  "让身体里的氢原子，唱一首 123 MHz 的歌。": "Making the hydrogen in your body sing at 123 MHz.",
+  "Siemens Healthineers MAGNETOM Vida 3 T。拆开一层套一层的“保温瓶”，看 4.2 K 液氦里的超导线圈、会咚咚作响的梯度线圈和 16 根铜条的射频鸟笼；跟着一次头部扫描，看氢核被推倒又立起来、回波填满 k 空间、傅里叶变换出一张脑切面，再看磁场为什么能把钢瓶吸进孔洞。": "The Siemens Healthineers MAGNETOM Vida 3 T. Take apart the flask-inside-a-flask to find superconducting coils in 4.2 K helium, banging gradient coils and a 16-rung RF birdcage; follow a head scan as hydrogen nuclei tip over and stand back up, echoes fill k-space and a Fourier transform yields a brain slice — then see why the field can pull a steel cylinder into the bore.",
+  "扫描全过程与爆炸拆解": "A full scan and exploded views",
+  "真实 FFT 的 k 空间实验": "A k-space lab with a real FFT",
+  "对比度、杂散磁场与安全": "Contrast, stray field and safety",
+  "超导磁体、梯度与射频": "Superconducting magnet, gradients and RF"
 };
