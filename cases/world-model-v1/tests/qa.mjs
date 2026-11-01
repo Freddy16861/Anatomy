@@ -2,6 +2,7 @@
 // 使用 Anatomy 技能自带的无头 Chrome 工具（开发工具，不打包进页面）；可用 ANATOMY_PATH 指定技能目录。
 // 运行：node cases/world-model-v1/tests/qa.mjs   导出封面：加 --cover
 import { spawnSync } from "node:child_process";
+import { createRequire } from "node:module";
 import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
 import { homedir } from "node:os";
 import { join, resolve } from "node:path";
@@ -83,7 +84,8 @@ if (process.argv.includes("--cover")) {
   const cover = join(TMP, "wm-cover.html");
   writeFileSync(cover, `<!doctype html><meta charset="utf-8"><style>${css}\nhtml,body{margin:0;background:#f7f6f2}.cover{width:1280px;height:600px;overflow:hidden;position:relative}.cover svg{position:absolute;left:50%;top:50%;width:1180px;height:auto;transform:translate(-50%,-47%)}</style><body><div class="iso" data-theme="light"><div class="cover">${svg}</div></div></body>`);
   // Chrome renders the vector page at 3× device pixels: 1280 × 600 CSS px → 3840 × 1800.
-  const chrome = process.env.CHROME_PATH || "C:/Program Files/Google/Chrome/Application/chrome.exe";
+  const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_PATH || "playwright");
+  const chrome = process.env.CHROME_PATH || chromium.executablePath();
   const target = resolve("cases/world-model-v1/assets/cover.png");
   const r = spawnSync(chrome, ["--headless=new", "--disable-gpu", "--hide-scrollbars", "--window-size=1280,600", "--force-device-scale-factor=3", `--screenshot=${target}`, pathToFileURL(cover).href], { encoding: "utf8", timeout: 60000 });
   assert.equal(r.status, 0, r.stderr);

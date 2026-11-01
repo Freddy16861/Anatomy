@@ -48,6 +48,8 @@ dist/exports/<id>.html     可独立分发的离线案例
 
 首次开发运行 `npm install`。`npm run build` 构建全部已登记案例和首页；`npm start` 仅提供 `dist/` 的预览服务。
 
+运行浏览器验收前，再执行 `npx playwright install chromium` 安装 Playwright 浏览器。默认使用该浏览器；如需指定已有 Chrome，可设置 `CHROME_PATH`。世界模型初版的独立浏览器验收还需要 Anatomy 技能工具，可通过 `ANATOMY_PATH` 指定技能目录；这不是浏览或构建作品集的要求。
+
 先选技术方案。项目技能 [figure-router](.claude/skills/figure-router/SKILL.md) 会按观察方式、形体、运动方式、画风和规模，在 Anatomy 等轴测 SVG、Anatomy 3D 旋转模式、Three.js 写实 3D 和混合方案之间选择；Three.js 的做法见 [threejs.md](.claude/skills/figure-router/references/threejs.md)，其中还包括导入 GLB 模型、滚动叙事、导出视频、后期效果和离线物理（这几项尚未在案例中实际使用）；Anatomy 作品的接入方式见 [anatomy-case.md](.claude/skills/figure-router/references/anatomy-case.md)，参考实现是 `cases/world-model-v1/`（世界模型初版）。
 
 新增案例时：

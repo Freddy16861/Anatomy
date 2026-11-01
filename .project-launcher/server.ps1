@@ -28,7 +28,11 @@ function Get-VerifiedProcess($record) {
 function Get-State {
   if (-not (Test-Path -LiteralPath $statePath)) { return $null }
   $saved = [IO.File]::ReadAllText($statePath, [Text.Encoding]::UTF8) | ConvertFrom-Json
-  if (-not [string]::Equals($saved.root, $projectRoot, [StringComparison]::OrdinalIgnoreCase)) { throw '进程记录属于另一个项目，已停止操作。' }
+  if (-not [string]::Equals($saved.root, $projectRoot, [StringComparison]::OrdinalIgnoreCase)) {
+    if ($Action -eq 'Stop') { throw '进程记录属于另一个项目，已停止操作。' }
+    Write-Host '发现其他项目路径的旧进程记录，将忽略该记录并检查端口。'
+    return $null
+  }
   return $saved
 }
 function Save-State($records) {
