@@ -2,7 +2,7 @@ import { build } from 'esbuild';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { cases } from '../src/portfolio/cases.mjs';
+import { cases, categories } from '../src/portfolio/cases.mjs';
 import { header, mark, favicon, brandCSS } from '../src/shared/brand.mjs';
 import { portfolioPage } from '../src/portfolio/page.mjs';
 
@@ -16,6 +16,7 @@ const ids=new Set();
 for(const c of cases) {
   if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(c.id)||ids.has(c.id))throw new Error(`Invalid or duplicate case id: ${c.id}`);
   ids.add(c.id);
+  if(!categories.some(g=>g.id===c.group))throw new Error(`Case ${c.id} has unknown group: ${c.group}`);
   const define={};
   for(const [key,asset] of Object.entries(c.defines||{}))define[key]=JSON.stringify((await readFile(asset.file)).toString(asset.encoding));
   let js,css=await readFile(c.css,'utf8'),figure='';

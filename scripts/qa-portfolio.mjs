@@ -24,9 +24,16 @@ try {
   const imageSize=await highDPI.locator('.case-preview img').first().evaluate(async img=>{await img.decode();return {width:img.naturalWidth,height:img.naturalHeight,required:img.clientWidth*devicePixelRatio};});
   assert.equal(imageSize.width,3840);assert.equal(imageSize.height,1800);assert.ok(imageSize.width>=imageSize.required,'cover does not upscale on large HiDPI screen');
   await highDPI.locator('.case-card').first().screenshot({path:'shots/portfolio/high-dpi-cover.png'});await highDPI.close();checks.push('3840px native cover, sufficient pixels at 2560px viewport / 2× DPI');
+  const shown=()=>page.locator('.case-card:visible').count();
+  const byGroup=cases.reduce((m,c)=>({...m,[c.group]:(m[c.group]||0)+1}),{});
+  assert.equal(await page.locator('.case-group').count(),Object.keys(byGroup).length);
+  for(const [id,n] of Object.entries(byGroup)){await page.locator(`.category-filter button[data-category="${id}"]`).click();assert.equal(await shown(),n,id);assert.equal(await page.locator(`.category-filter button[data-category="${id}"]`).getAttribute('aria-pressed'),'true');}
+  await page.locator('.category-filter button[data-category="ai"]').click();assert.match(page.url(),/#ai$/);await page.screenshot({path:'shots/portfolio/filter-ai.png'});
+  await page.reload();assert.equal(await shown(),byGroup.ai);
+  await page.locator('.category-filter button[data-category="all"]').click();assert.equal(await shown(),N);assert.equal(await page.evaluate(()=>location.hash),'');checks.push('category filter: every group, URL restore, back to all');
   await page.locator('#theme').click();assert.equal(await page.locator('body').getAttribute('class'),'dark');
   await page.screenshot({path:'shots/portfolio/dark.png',fullPage:true});await page.locator('#theme').click();checks.push('home theme');
-  await page.locator('.case-enter').first().click();await page.waitForFunction(()=>window.roadster);
+  await page.locator('a.case-enter[href*="cases/roadster/"]').click();await page.waitForFunction(()=>window.roadster);
   assert.match(page.url(),/cases\/roadster\/index.html$/);assert.match(await page.title(),/Roadster.*Fredgineer/);
   assert.equal(await page.locator('.brand').innerText().then(t=>t.includes('Fredgineer')),true);
   assert.equal(await page.locator('.back-portfolio').count(),1);
@@ -34,7 +41,7 @@ try {
   await page.screenshot({path:'shots/portfolio/roadster-brand.png',fullPage:true});
   await page.locator('.back-portfolio').click();await page.waitForFunction(n=>document.querySelectorAll('.case-card').length===n,N,{timeout:15000});assert.match(await page.title(),/Fredgineer/);assert.equal(await page.locator('.case-card').count(),N);checks.push('home → Roadster → home');
   await page.goto('http://127.0.0.1:4189/cases/roadster/');await page.waitForFunction(()=>window.roadster);checks.push('directory case URL');
-  await page.goto('http://127.0.0.1:4189/');await page.locator('.case-enter').nth(1).click();await page.waitForFunction(()=>window.worldModel);
+  await page.goto('http://127.0.0.1:4189/');await page.locator('a.case-enter[href*="cases/world-model/"]').click();await page.waitForFunction(()=>window.worldModel);
   assert.match(page.url(),/cases\/world-model\/index.html$/);assert.match(await page.title(),/(世界模型|World Model).*Fredgineer/);
   assert.equal(await page.locator('.back-portfolio').count(),1);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
@@ -45,14 +52,14 @@ try {
   await page.setViewportSize({width:390,height:844});await page.goto('http://127.0.0.1:4189/');
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
   await page.screenshot({path:'shots/portfolio/mobile.png',fullPage:true});
-  await page.locator('.case-enter').first().click();await page.waitForFunction(()=>window.roadster);assert.equal(await page.locator('.back-portfolio').isVisible(),true);
+  await page.locator('a.case-enter[href*="cases/roadster/"]').click();await page.waitForFunction(()=>window.roadster);assert.equal(await page.locator('.back-portfolio').isVisible(),true);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
   await page.screenshot({path:'shots/portfolio/roadster-mobile.png',fullPage:true});
   await page.locator('.brand').click();assert.match(await page.title(),/Fredgineer/);checks.push('390px home/case layout and back navigation');
   const offline=await browser.newContext({offline:true,viewport:{width:1200,height:900}}),file=await offline.newPage();
   const network=[];file.on('request',r=>{if(/^https?:/.test(r.url()))network.push(r.url());});file.on('pageerror',e=>errors.push(e.message));
   await file.goto(pathToFileURL(path.resolve('dist/index.html')).href+'?lang=zh-CN');assert.equal(await file.locator('.case-card').count(),N);
-  await file.locator('.case-enter').first().click();await file.waitForFunction(()=>window.roadster);
+  await file.locator('a.case-enter[href*="cases/roadster/"]').click();await file.waitForFunction(()=>window.roadster);
   await file.locator('.back-portfolio').click();await file.waitForFunction(n=>document.querySelectorAll('.case-card').length===n,N,{timeout:15000});assert.equal(await file.locator('.case-card').count(),N);
   await file.goto(pathToFileURL(path.resolve('dist/exports/roadster.html')).href+'?lang=zh-CN');await file.waitForFunction(()=>window.roadster);
   await file.goto(pathToFileURL(path.resolve('dist/exports/world-model.html')).href+'?lang=zh-CN');await file.waitForFunction(()=>window.worldModel);

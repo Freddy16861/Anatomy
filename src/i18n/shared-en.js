@@ -179,12 +179,28 @@ export default {
   "床旁运行与爆炸拆解": "Bedside run and exploded views",
   "泵曲线与膜肺气体交换": "Pump curves and membrane gas exchange",
   "VV / VA 与插管上机": "VV / VA and cannulation",
-  "离心泵、膜肺与插管": "Pump, membrane and cannulas",
+  "离心泵、膜肺与插管": "Pump, membrane and cannulas"
+,
   "核磁共振 MRI": "MRI Scanner",
   "让身体里的氢原子，唱一首 123 MHz 的歌。": "Making the hydrogen in your body sing at 123 MHz.",
   "Siemens Healthineers MAGNETOM Vida 3 T。拆开一层套一层的“保温瓶”，看 4.2 K 液氦里的超导线圈、会咚咚作响的梯度线圈和 16 根铜条的射频鸟笼；跟着一次头部扫描，看氢核被推倒又立起来、回波填满 k 空间、傅里叶变换出一张脑切面，再看磁场为什么能把钢瓶吸进孔洞。": "The Siemens Healthineers MAGNETOM Vida 3 T. Take apart the flask-inside-a-flask to find superconducting coils in 4.2 K helium, banging gradient coils and a 16-rung RF birdcage; follow a head scan as hydrogen nuclei tip over and stand back up, echoes fill k-space and a Fourier transform yields a brain slice — then see why the field can pull a steel cylinder into the bore.",
   "扫描全过程与爆炸拆解": "A full scan and exploded views",
   "真实 FFT 的 k 空间实验": "A k-space lab with a real FFT",
   "对比度、杂散磁场与安全": "Contrast, stray field and safety",
-  "超导磁体、梯度与射频": "Superconducting magnet, gradients and RF"
+  "超导磁体、梯度与射频": "Superconducting magnet, gradients and RF",
+  "消费电子": "Consumer electronics",
+  "作品分类": "Filter works by category",
+  "全部": "All",
+  "航天": "Space",
+  "交通与重型工程": "Transport & heavy engineering",
+  "能源": "Energy",
+  "芯片与计算": "Chips & computing",
+  "医疗": "Medical",
+  "折叠屏铰链": "Foldable Hinge",
+  "一块玻璃屏，对折五十万次。": "One glass screen, folded half a million times.",
+  "Samsung Galaxy Z Fold7 和它的 Armor FlexHinge。拆开 4.2 毫米的机身和铰链引擎，看两半机身怎样绕着屏幕的弯曲段转动、翼板怎样把屏幕围成一滴水、凸轮和碟簧怎样让它停在半空，再看试验机怎样 13 天开合 50 万次，和七代 Fold 怎样从 17.1 毫米薄到 8.9 毫米。": "The Samsung Galaxy Z Fold7 and its Armor FlexHinge. Take apart the 4.2 mm body and the hinge engines, see how the two halves swing around the bending stretch of the screen, how the wing plates wrap it into a water drop and how a cam and disc springs let it hover mid-air — then watch a rig fold it 500,000 times in 13 days and seven Fold generations slim down from 17.1 mm to 8.9 mm.",
+  "开合与爆炸拆解": "Folding and exploded views",
+  "水滴截面与弯曲实验": "Waterdrop section and a bend lab",
+  "悬停力矩与 50 万次": "Free-stop torque and 500,000 folds",
+  "水滴铰链、悬停与耐久": "Waterdrop hinge, free stop and endurance"
 };

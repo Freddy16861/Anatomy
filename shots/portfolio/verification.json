@@ -1,8 +1,9 @@
 {
   "passed": true,
   "checks": [
-    "home, 17 real cases, shared F brand, favicon, desktop layout",
+    "home, 21 real cases, shared F brand, favicon, desktop layout",
     "3840px native cover, sufficient pixels at 2560px viewport / 2× DPI",
+    "category filter: every group, URL restore, back to all",
     "home theme",
     "home → Roadster → home",
     "directory case URL",

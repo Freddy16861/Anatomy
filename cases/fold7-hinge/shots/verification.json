@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "checks": [
+    "scene built (289 draw calls); frame 144.0 × 159.0 mm, closed 11.3 mm with the camera bump",
+    "seven modes at 34 stages; angle, bend radius, strain, slider, gap, torque and counter readouts match the pure model",
+    "twelve parts selectable; focus opens the exploded view; half-section; scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "bend lab: six presets give the model strain; too tight warns; Fold7 closes at 8.9 mm",
+    "torque lab: four presets give the model range and force; 10° falls closed; life slider",
+    "six-step scroll story; step buttons jump into the lab",
+    "theme toggle",
+    "390px mobile layout in all seven modes and the story, no horizontal overflow",
+    "offline export; reduced motion static until the user plays",
+    "English page fully translated",
+    "offline portfolio → hinge → portfolio"
+  ],
+  "initial": {
+    "mode": "fold",
+    "progress": 0.38,
+    "playing": false,
+    "cut": false,
+    "selected": "wings",
+    "phase": 2,
+    "camera": [
+      -0.5544619589908614,
+      1.9163605162998254,
+      3.0297463932724087
+    ],
+    "target": [
+      -0.10000000000000002,
+      0.25,
+      0
+    ],
+    "render": {
+      "calls": 289,
+      "triangles": 40040
+    },
+    "reduced": false,
+    "inView": true,
+    "labels": [
+      "90°：松手也不倒"
+    ],
+    "readout": [
+      "90°",
+      "3.94 mm",
+      "0.57%",
+      "49.5°",
+      "0.63 mm",
+      "100 µm"
+    ],
+    "state": "90 °"
+  },
+  "errors": [],
+  "requests": []
+}
