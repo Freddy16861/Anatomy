@@ -269,7 +269,10 @@ function init() {
   controls.addEventListener('change', request);
   controls.addEventListener('start', () => { cameraTween = null; request(); });
   document.addEventListener('visibilitychange', () => { visible = !document.hidden; last = 0; request(); });
-  const io = new IntersectionObserver(() => { inView = [$('viewport'), $('story-stage')].some(el => { const r = el.getBoundingClientRect(); return r.bottom > -120 && r.top < innerHeight + 120 && el.contains($('scene')); }); last = 0; request(); }, { rootMargin: '120px' });
+  // Render only while the stage holding the canvas is near the screen. Also called when the canvas moves
+  // between stages, because the observer does not fire for a stage that is already on screen.
+  const syncInView = () => { inView = [$('viewport'), $('story-stage')].some(el => { const r = el.getBoundingClientRect(); return r.bottom > -120 && r.top < innerHeight + 120 && el.contains($('scene')); }); last = 0; request(); };
+  const io = new IntersectionObserver(syncInView, { rootMargin: '120px' });
   io.observe($('viewport')); io.observe($('story-stage'));
 
   document.querySelectorAll('button[data-mode]').forEach(b => b.addEventListener('click', () => { clearFocus(); switchMode(b.dataset.mode); }));
@@ -296,7 +299,7 @@ function init() {
   $('instrument').addEventListener('change', () => { instrument = $('instrument').value; const i = INSTRUMENTS[instrument]; if (lambda < i.lo || lambda > i.hi) { lambda = Math.sqrt(i.lo * i.hi); $('lambda').value = String(lambdaTo(lambda)); } drawState(); request(); });
   document.querySelectorAll('[data-layers]').forEach(b => b.addEventListener('click', () => { layerCount = Number(b.dataset.layers); document.querySelectorAll('[data-layers]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); drawState(); request(); }));
   $('theme').addEventListener('click', () => {
-    light = !light; document.body.classList.toggle('light-stage', light);
+    light = !light; document.body.classList.toggle('light-stage', light); document.body.classList.toggle('dark', !light);
     scene.background.setHex(light ? 0xdfe2e4 : 0x05070b); stars.visible = !light; stars.material.opacity = light ? 0 : 0.85;
     renderer.toneMappingExposure = light ? 0.9 : 0.95; request();
   });
@@ -328,10 +331,10 @@ function init() {
     const active = sec.top < mid && sec.bottom > mid;
     if (active && !story) {
       saved = { mode, progress }; story = true; setPlaying(false); clearFocus();
-      $('story-stage').append($('scene')); storyStep = -1; resize();
+      $('story-stage').append($('scene')); storyStep = -1; resize(); syncInView();
     } else if (!active && story) {
       story = null; $('viewport').prepend($('scene'));
-      mode = saved.mode; switchMode(saved.mode, false); progress = saved.progress; aim('iso', true); drawState(); resize();
+      mode = saved.mode; switchMode(saved.mode, false); progress = saved.progress; aim('iso', true); drawState(); resize(); syncInView();
     }
     if (!story) return;
     let idx = 0; STEPS.forEach((s, i) => { if (s.el.getBoundingClientRect().top < mid) idx = i; });
@@ -355,7 +358,7 @@ function init() {
     },
     view(name) { aim(name, true); drawState(); controls.update(); renderer.render(scene, camera); },
     state() {
-      return { mode, progress, playing, inspection, selected, story: !!story, instrument, lambda, layerCount, pose: JSON.parse(JSON.stringify({ ...pose, align: pose.align ? { step: pose.align.step, light: pose.align.light } : null })),
+      return { mode, progress, playing, inspection, selected, story: !!story, inView, instrument, lambda, layerCount, pose: JSON.parse(JSON.stringify({ ...pose, align: pose.align ? { step: pose.align.step, light: pose.align.light } : null })),
         psf: lastPSF ? { rms: lastPSF.rmsNm, strehl: lastPSF.strehlFFT } : null, parts: model.partCount, reduced: reduced.matches, renderer: renderer.info.render,
         visibleRays: rays.group.visible, orbitVisible: orbit.group.visible, observatoryVisible: model.root.visible, safe: [safeLo, safeHi], shadowed: coldSideShadowed(pose.pitch || 0) };
     },

@@ -41,7 +41,7 @@ if(renderer)init();
 function init(){
   const W=createWorld(renderer),{scene}=W,camera=new T.PerspectiveCamera(30,1,.001,60);
   const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=.12;controls.zoomToCursor=true;controls.minDistance=.005;controls.maxDistance=12;
-  let picked=false,mode='exterior',p=0,playing=false,cut=false,selected='cap',speed=1,raf=0,visible=!document.hidden,inView=true,viewHeight=.36,cameraTween=null,dark=false,lastAuto=null,pose=null,t0=performance.now();
+  let picked=false,mode='exterior',p=0,playing=false,cut=false,selected='cap',speed=1,raf=0,visible=!document.hidden,inView=true,viewHeight=.36,cameraTween=null,dark=true,lastAuto=null,pose=null,t0=performance.now();
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let anchorP=0,anchorAt=0;const resumeClock=()=>{anchorP=p;anchorAt=performance.now();};
   let tris=0;scene.traverse(o=>{if(o.isMesh&&o.geometry.index)tris+=o.geometry.index.count/3;});

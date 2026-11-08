@@ -33,7 +33,7 @@ function init(){
   // A soft radial contact patch grounds the display without a grid or a floating sci-fi ring.
   const shadowCanvas=document.createElement('canvas');shadowCanvas.width=shadowCanvas.height=128;const sx=shadowCanvas.getContext('2d'),grad=sx.createRadialGradient(64,64,0,64,64,64);grad.addColorStop(0,'rgba(0,0,0,.45)');grad.addColorStop(1,'rgba(0,0,0,0)');sx.fillStyle=grad;sx.fillRect(0,0,128,128);
   const shadow=new T.Mesh(new T.PlaneGeometry(23,23),new T.MeshBasicMaterial({map:new T.CanvasTexture(shadowCanvas),transparent:true,depthWrite:false}));shadow.rotation.x=-Math.PI/2;shadow.position.y=-26.82;scene.add(shadow);
-  let mode='exterior',p=0,playing=false,cutaway=false,selected='skin',inspection=null,speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=65,cameraTween=null,light=false;
+  let mode='exterior',p=0,playing=false,cutaway=false,selected='skin',inspection=null,speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=65,cameraTween=null,dark=true;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let anchorP=0,anchorAt=0;
   function resumeClock(){anchorP=p;anchorAt=performance.now();}
@@ -70,7 +70,7 @@ function init(){
   $('play').onclick=()=>{if(p>=1){p=0;draw();}setPlaying(!playing,true);};$('reset').onclick=()=>{p=0;setPlaying(false);draw();};$('progress').oninput=e=>{setPlaying(false);p=Number(e.target.value)/1000;draw();};$('speed').onchange=e=>{resumeClock();speed=Number(e.target.value);};
   $('serial-view').onclick=()=>{switchMode('exterior',0);focus('skin');$('viewport').scrollIntoView({block:'center',behavior:reduced.matches?'instant':'smooth'});};
   $('cutaway').onchange=e=>{cutaway=e.target.checked;draw();};$('focus').onclick=()=>focus(selected);$('exit-focus').onclick=()=>{inspection=null;cutaway=false;$('cutaway').checked=false;$('exit-focus').hidden=true;draw();aim('iso');};$('fit').onclick=()=>aim('iso');
-  $('theme').onclick=()=>{light=!light;document.body.classList.toggle('dark',light);studioBackground.set(light?0x10171b:0x171d20);if(mode!=='entry')scene.background=studioBackground;request();};
+  $('theme').onclick=()=>{dark=!dark;document.body.classList.toggle('dark',dark);if(mode!=='entry')scene.background=studioBackground;request();};
   $('viewport').onkeydown=e=>{if(['ArrowLeft','ArrowRight','Home','End',' '].includes(e.key))e.preventDefault();if(e.key===' '){if(p>=1)p=0;setPlaying(!playing,true);}if(e.key==='Escape')setPlaying(false);if(e.key==='ArrowLeft'||e.key==='ArrowRight'){setPlaying(false);p=clamp(p+(e.key==='ArrowRight'?.025:-.025));draw();}if(e.key==='Home'||e.key==='End'){setPlaying(false);p=e.key==='Home'?0:1;draw();}};
   controls.addEventListener('change',request);controls.addEventListener('start',()=>{cameraTween=null;request();});
   let pointerStart=null;renderer.domElement.addEventListener('pointerdown',e=>pointerStart=[e.clientX,e.clientY]);renderer.domElement.addEventListener('pointerup',e=>{if(!pointerStart||Math.hypot(e.clientX-pointerStart[0],e.clientY-pointerStart[1])>5)return;const b=renderer.domElement.getBoundingClientRect(),ray=new T.Raycaster();ray.setFromCamera(new T.Vector2((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1),camera);const isVisible=o=>{while(o){if(!o.visible)return false;o=o.parent;}return true;};const hit=ray.intersectObjects(ship.pickable.filter(isVisible),false)[0];if(hit)select(hit.object.userData.system);});

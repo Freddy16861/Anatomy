@@ -102,7 +102,7 @@ function init(){
   const xsCtx=$('micro-canvas').getContext('2d');
   const tableTop=new T.Mesh(new T.BoxGeometry(80,1.2,60),new T.MeshStandardMaterial({color:0x2a3033,metalness:.2,roughness:.75}));tableTop.position.y=-.9;tableTop.receiveShadow=true;scene.add(tableTop);
 
-  let mode='exterior',p=0,playing=false,section=false,selected='hbm',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=30,cameraTween=null,dark=false,lastAuto=null,animTime=0,xsKey='';
+  let mode='exterior',p=0,playing=false,section=false,selected='hbm',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=30,cameraTween=null,dark=true,lastAuto=null,animTime=0,xsKey='';
   const params={...DEFAULT_PARAMS};
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let anchorP=0,anchorAt=0;const resumeClock=()=>{anchorP=p;anchorAt=performance.now();};

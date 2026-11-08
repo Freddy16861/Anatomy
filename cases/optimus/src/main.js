@@ -27,7 +27,7 @@ function init(){
   const W=createWorld(renderer),{scene,robot}=W;
   const camera=new T.PerspectiveCamera(30,1,.02,80);
   const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=.12;controls.zoomToCursor=true;controls.minDistance=.15;controls.maxDistance=14;
-  let mode='exterior',p=0,playing=false,ghost=false,selected='shell',speed=1,raf=0,visible=!document.hidden,inView=true,viewHeight=2,cameraTween=null,dark=false,lastAuto=null,pose=null;
+  let mode='exterior',p=0,playing=false,ghost=false,selected='shell',speed=1,raf=0,visible=!document.hidden,inView=true,viewHeight=2,cameraTween=null,dark=true,lastAuto=null,pose=null;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let anchorP=0,anchorAt=0;const resumeClock=()=>{anchorP=p;anchorAt=performance.now();};
   $('geometry-count').textContent=tr(`{0} 个建模零件 · {1} 个旋转 + {2} 个直线执行器 · 每只手 {3} 自由度`, robot.stats.parts.toLocaleString(), robot.stats.rotary, robot.stats.linear, handDoF());

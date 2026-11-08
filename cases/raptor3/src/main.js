@@ -74,7 +74,7 @@ function init(){
   const puffN=260,puffPts=new Float32Array(puffN*3),seeds=Array.from({length:puffN},()=>[Math.random(),Math.random(),Math.random()]);
   const puff=new T.Points(new T.BufferGeometry().setAttribute('position',new T.BufferAttribute(puffPts,3)),new T.PointsMaterial({color:0xdfe6ee,map:dot,size:.35,transparent:true,opacity:0,depthWrite:false}));puff.frustumCulled=false;eng.engine.add(puff);
 
-  let mode='exterior',p=0,playing=false,section=false,selected='otp',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=4,cameraTween=null,dark=false,lastAuto=null,animTime=0,view='iso';
+  let mode='exterior',p=0,playing=false,section=false,selected='otp',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=4,cameraTween=null,dark=true,lastAuto=null,animTime=0,view='iso';
   const params={...DEFAULT_PARAMS};
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let anchorP=0,anchorAt=0;const resumeClock=()=>{anchorP=p;anchorAt=performance.now();};

@@ -66,7 +66,7 @@ function init(){
   const gas=new T.Points(new T.BufferGeometry().setAttribute('position',new T.BufferAttribute(gasPts,3)),pmat(0xb9b2a4));scene.add(gas);
   const plume=new T.Points(new T.BufferGeometry().setAttribute('position',new T.BufferAttribute(plumePts,3)),pmat(0x9b948a));plume.material.size=.3;scene.add(plume);
 
-  let mode='exterior',p=0,playing=false,section=false,selected='modules',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=5,cameraTween=null,dark=false,lastAuto=null,animTime=0;
+  let mode='exterior',p=0,playing=false,section=false,selected='modules',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=5,cameraTween=null,dark=true,lastAuto=null,animTime=0;
   const params={...DEFAULT_PARAMS};
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let anchorP=0,anchorAt=0;const resumeClock=()=>{anchorP=p;anchorAt=performance.now();};

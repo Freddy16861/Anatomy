@@ -120,7 +120,7 @@ function init(){
   const floor=new T.Mesh(new T.CircleGeometry(1600,64),new T.MeshStandardMaterial({color:0x252b2e,metalness:.1,roughness:.85}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
   const mctx=$('micro-canvas').getContext('2d');
 
-  let mode='exterior',p=0,playing=false,section=false,selected='wiring',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=250,cameraTween=null,dark=false,lastAuto=null,animTime=0;
+  let mode='exterior',p=0,playing=false,section=false,selected='wiring',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=250,cameraTween=null,dark=true,lastAuto=null,animTime=0;
   const params={...DEFAULT_PARAMS};
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let anchorP=0,anchorAt=0;const resumeClock=()=>{anchorP=p;anchorAt=performance.now();};

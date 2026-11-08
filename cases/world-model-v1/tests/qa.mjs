@@ -57,9 +57,9 @@ const poses = drive([
   go(0, "hold", 0), ["key", "ArrowRight"], ["wait", 200], ["eval", "wm.state().step"],
   go(3, "result", 1.2), ["click", "[data-action=restart]"], ["wait", 300], ["eval", "wm.state().step + ':' + wm.state().phase"], ["wait", 5200], ["eval", "'after:' + wm.state().step"],
   ["click", "#theme"], ["wait", 200], ["eval", "document.getElementById('wm-iso').dataset.theme"],
-  go(4, "run", 1.5), ["shot", `${SHOTS}/desktop-dark.png`, ".iso-plate", 1.5],
+  go(4, "run", 1.5), ["shot", `${SHOTS}/desktop-light.png`, ".iso-plate", 1.5],
 ], ["--width", "1280"]);
-for (const want of ["1 / 6 · 任务：接住球", "2 / 6 · 看到才动 · 没接住", "3 / 6 · 背答案 · 接住 ✓", "4 / 6 · 换个情况 · 没接住", "正好落进杯子 ✓", "5 / 6 · 小世界 · 接住 ✓", "背的答案只对没有挡板的那一道题", "小世界先演了一遍", "eval: 1", "\"0:enter\"", "\"after:1\"", "\"dark\""]) assert.ok(poses.includes(want), `desktop poses show “${want}”`);
+for (const want of ["1 / 6 · 任务：接住球", "2 / 6 · 看到才动 · 没接住", "3 / 6 · 背答案 · 接住 ✓", "4 / 6 · 换个情况 · 没接住", "正好落进杯子 ✓", "5 / 6 · 小世界 · 接住 ✓", "背的答案只对没有挡板的那一道题", "小世界先演了一遍", "eval: 1", "\"0:enter\"", "\"after:1\"", "\"light\""]) assert.ok(poses.includes(want), `desktop poses show “${want}”`);
 
 // 3. Phone: no sideways scroll, controls and note still there.
 const phone = run("capture.mjs", [PAGE, "--out", `${SHOTS}/phone.png`, "--width", "390", "--scale", "2", "--wait", "1200"]);

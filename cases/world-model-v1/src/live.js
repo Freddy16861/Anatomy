@@ -267,4 +267,5 @@ if (themeButton && isoRoot) themeButton.addEventListener("click", () => {
   const dark = isoRoot.dataset.theme !== "dark";
   isoRoot.dataset.theme = dark ? "dark" : "light";
   document.body.classList.toggle("wm-dark", dark);
+  document.body.classList.toggle("dark", dark);
 });

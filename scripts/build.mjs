@@ -5,6 +5,7 @@ import { pathToFileURL } from 'node:url';
 import { cases, categories } from '../src/portfolio/cases.mjs';
 import { header, mark, favicon, brandCSS } from '../src/shared/brand.mjs';
 import { portfolioPage } from '../src/portfolio/page.mjs';
+import { caseThemeCSS } from '../src/shared/case-theme.mjs';
 
 const safeJS=s=>s.replace(/<\/script/gi,'<\\/script');
 async function bundle(entry,define={}) {
@@ -26,7 +27,7 @@ for(const c of cases) {
     const made=await (await import(pathToFileURL(path.resolve(c.figure)).href)).build();
     js=safeJS(made.script);css=made.css+'\n'+css;figure=made.body;
   } else js=await bundle(c.entry,define);
-  const render=home=>template.replace('/*__CSS__*/',()=>css+'\n'+brandCSS).replace('/*__JS__*/',()=>js).replace('<!--__FIGURE__-->',()=>figure).replace('<!--__HEADER__-->',()=>header(home,c.title+' / '+(c.headerTag||'结构研究'),true)).replace('__FAVICON__',()=>favicon);
+  const render=home=>template.replace('<body',()=>`<body class="${c.kind==='anatomy'?'dark wm-dark':'dark'}"`).replace('/*__CSS__*/',()=>css+'\n'+brandCSS+'\n'+caseThemeCSS).replace('/*__JS__*/',()=>js).replace('<!--__FIGURE__-->',()=>figure).replace('<!--__HEADER__-->',()=>header(home,c.title+' / '+(c.headerTag||'结构研究'),true)).replace('__FAVICON__',()=>favicon);
   await output(`dist/cases/${c.id}/index.html`,render('../../index.html'));
   await output(`dist/exports/${c.id}.html`,render('../index.html'));
   console.log(`Case built: ${c.id} (offline HTML)`);

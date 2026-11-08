@@ -45,7 +45,7 @@ function init(){
   const sat=createSatellite();scene.add(sat.root);
   const world=createEarthScene(renderer);scene.add(world.root);
 
-  let mode='exterior',p=0,playing=false,thrust=false,selected='bus',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=30,cameraTween=null,dark=false,lastAuto=null,simTime=0;
+  let mode='exterior',p=0,playing=false,thrust=false,selected='bus',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=30,cameraTween=null,dark=true,lastAuto=null,simTime=0;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let anchorP=0,anchorAt=0;const resumeClock=()=>{anchorP=p;anchorAt=performance.now();};
   $('geometry-count').textContent=tr(`{0} 个卫星零件 · {1} 颗星座卫星`, sat.stats.parts.toLocaleString(), world.stats.satellites.toLocaleString());

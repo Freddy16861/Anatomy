@@ -71,7 +71,7 @@ function init(){
   const launchers=Object.fromEntries(Object.keys(AIRCRAFT).map(k=>[k,mk(k)])),trappers=Object.fromEntries(Object.keys(AIRCRAFT).map(k=>[k,mk(k)]));
   const pickable=[...ship.pickable];actors.traverse(o=>{if(o.isMesh)pickable.push(o);});
 
-  let mode='exterior',p=0,playing=false,section=false,selected='emals',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=200,cameraTween=null,darkUI=false,lastAuto=null,animTime=0,view='iso';
+  let mode='exterior',p=0,playing=false,section=false,selected='emals',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=200,cameraTween=null,darkUI=true,lastAuto=null,animTime=0,view='iso';
   const params={...DEFAULT_PARAMS};
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let anchorP=0,anchorAt=0;const resumeClock=()=>{anchorP=p;anchorAt=performance.now();};

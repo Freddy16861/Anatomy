@@ -111,6 +111,11 @@ await page.locator('#theme').click(); await page.evaluate(() => window.jwst.set(
 await page.evaluate(() => window.jwst.set('thermal', 0.5)); await stage('light-thermal');
 await page.locator('#theme').click();
 // 9. Scroll story moves the canvas into the sticky stage and drives the model.
+// Scrolling in small steps matters: the stage must already be on screen when the canvas moves into it.
+await page.evaluate(() => scrollTo(0, 0)); await page.waitForTimeout(300); await page.mouse.move(2, 500);
+for (let i = 0; i < 400 && !(await state()).story; i++) { await page.mouse.wheel(0, 80); await page.waitForTimeout(40); }
+await page.waitForTimeout(300);
+s = await state(); assert.equal(s.story, true); assert.equal(s.inView, true, 'story stage keeps rendering after a gradual scroll');
 await page.locator('#story').scrollIntoViewIfNeeded();
 const steps = await page.locator('[data-step]').count(); assert.equal(steps, 7);
 const storyModes = [];

@@ -29,7 +29,7 @@ if(renderer)init();
 function init(){
   const W=createWorld(renderer),{scene}=W,camera=new T.PerspectiveCamera(30,1,.005,200);
   const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=.12;controls.zoomToCursor=true;controls.minDistance=.05;controls.maxDistance=40;
-  let picked=false,mode='bedside',p=0,playing=false,cut=false,selected='fibers',speed=1,raf=0,visible=!document.hidden,inView=true,viewHeight=1,cameraTween=null,dark=false,lastAuto=null,pose=null;const t0=performance.now();
+  let picked=false,mode='bedside',p=0,playing=false,cut=false,selected='fibers',speed=1,raf=0,visible=!document.hidden,inView=true,viewHeight=1,cameraTween=null,dark=true,lastAuto=null,pose=null;const t0=performance.now();
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let anchorP=0,anchorAt=0;const resumeClock=()=>{anchorP=p;anchorAt=performance.now();};
   let tris=0;scene.traverse(o=>{if(o.isMesh&&o.geometry.index)tris+=o.geometry.index.count/3*(o.isInstancedMesh?o.count:1);});

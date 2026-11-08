@@ -43,7 +43,7 @@ function init(){
   const site=createPorpoiseScene(mach.M);scene.add(site.root);
   const cmp=createCompareScene(mach.M);scene.add(cmp.root);
 
-  let mode='exterior',p=0,playing=false,section=false,selected='cutter',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=9,cameraTween=null,dark=false,lastAuto=null;
+  let mode='exterior',p=0,playing=false,section=false,selected='cutter',speed=1,raf=0,last=0,settle=0,visible=!document.hidden,inView=true,viewHeight=9,cameraTween=null,dark=true,lastAuto=null;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let anchorP=0,anchorAt=0;const resumeClock=()=>{anchorP=p;anchorAt=performance.now();};
   $('geometry-count').textContent=tr(`{0} 个建模零件 · 每环 {1} 块管片 · {2} 根推进油缸`, mach.stats.parts.toLocaleString(), mach.stats.segmentsPerRing, mach.stats.cylinders);

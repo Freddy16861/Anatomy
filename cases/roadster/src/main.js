@@ -268,7 +268,7 @@ function init() {
   $('airflow').addEventListener('change',()=>{drawState();request();});
   $('configuration').addEventListener('change',()=>{drawState();request();});
   $('theme').addEventListener('click', () => {
-    light = !light; document.body.classList.toggle('light-stage', light);
+    light = !light; document.body.classList.toggle('light-stage', light); document.body.classList.toggle('dark', !light);
     scene.background.setHex(light ? 0xe4e6e1 : 0x191e21); floorMat.color.setHex(light ? 0x9da89c : 0x020405);
     scene.fog.color.setHex(light ? 0xe4e6e1 : 0x191e21);
     stageMaterial.color.setHex(light ? 0x9ca8a1 : 0x4a5458); grid.material.color.setHex(light ? 0x84958a : 0x303b3f);
