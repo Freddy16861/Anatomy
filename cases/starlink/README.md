@@ -4,7 +4,7 @@ Fredgineer 的第五个独立案例。面向零基础观众，用一颗 V2 mini 
 
 ## 浏览
 
-项目根目录双击 `start-server.bat`，打开 http://127.0.0.1:4189/cases/starlink/ ，作品集首页也有入口。停止服务用 `stop-server.bat`。
+项目根目录双击 `start-server.bat`，打开 http://127.0.0.1:4190/cases/starlink/ ，作品集首页也有入口。停止服务用 `stop-server.bat`。
 
 离线文件 `dist/exports/starlink.html` 可以双击独立运行。环境光和全部代码都已内嵌，运行时没有网络请求。
 

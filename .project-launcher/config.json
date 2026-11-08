@@ -1,14 +1,14 @@
 {
   "name": "Fredgineer",
-  "frontendUrl": "http://127.0.0.1:4189/",
+  "frontendUrl": "http://127.0.0.1:4190/",
   "requiredFiles": ["dist/index.html", "scripts/serve.mjs"],
   "services": [{
     "id": "portfolio",
     "command": "node",
     "arguments": ["{root}/scripts/serve.mjs"],
-    "port": 4189,
-    "url": "http://127.0.0.1:4189/",
+    "port": 4190,
+    "url": "http://127.0.0.1:4190/",
     "marker": "Fredgineer",
-    "environment": {"PORT": "4189"}
+    "environment": {"PORT": "4190"}
   }]
 }

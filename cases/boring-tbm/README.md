@@ -4,7 +4,7 @@ Fredgineer 的第六个独立案例。面向零基础观众，用一台按公开
 
 ## 浏览
 
-项目根目录双击 `start-server.bat`，打开 http://127.0.0.1:4189/cases/boring-tbm/index.html ，作品集首页也有入口。停止服务用 `stop-server.bat`。离线文件 `dist/exports/boring-tbm.html` 可以双击打开，运行时没有网络请求。
+项目根目录双击 `start-server.bat`，打开 http://127.0.0.1:4190/cases/boring-tbm/index.html ，作品集首页也有入口。停止服务用 `stop-server.bat`。离线文件 `dist/exports/boring-tbm.html` 可以双击打开，运行时没有网络请求。
 
 ## 选型：Three.js 写实 3D + HTML 标注层（方案 C + D）
 

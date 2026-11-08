@@ -4,7 +4,7 @@
 
 ## 直接使用
 
-返回项目根目录双击 `start-server.bat`（打开作品集首页，再选择 Roadster）：在隐藏窗口中后台运行服务，确认就绪后自动打开作品集首页；案例地址为 http://127.0.0.1:4189/cases/roadster/ 。重复启动会复用现有进程。双击 `stop-server.bat` 只停止本项目启动的服务，重复停止也安全。后台运行不依赖代理或终端保持打开，不会设置开机自启。
+返回项目根目录双击 `start-server.bat`（打开作品集首页，再选择 Roadster）：在隐藏窗口中后台运行服务，确认就绪后自动打开作品集首页；案例地址为 http://127.0.0.1:4190/cases/roadster/ 。重复启动会复用现有进程。双击 `stop-server.bat` 只停止本项目启动的服务，重复停止也安全。后台运行不依赖代理或终端保持打开，不会设置开机自启。
 
 启动服务需要 Node.js；本项目的预览服务无需安装 npm 依赖。日志位于 `.local-server/portfolio.stdout.log` 和 `.local-server/portfolio.stderr.log`，进程状态位于 `.local-server/state.json`。若端口被其他程序占用，启动器会报错，不会关闭那个程序。失败时窗口保留并提示原因。
 
@@ -35,7 +35,7 @@
 
 ## 开发与验证
 
-`npm install` 安装依赖，`npm run build` 生成离线 HTML。作品集首页位于 `dist/index.html`，案例位于 `dist/cases/roadster/index.html`。`npm start` 启动本地预览，默认地址为 http://127.0.0.1:4189 。
+`npm install` 安装依赖，`npm run build` 生成离线 HTML。作品集首页位于 `dist/index.html`，案例位于 `dist/cases/roadster/index.html`。`npm start` 启动本地预览，默认地址为 http://127.0.0.1:4190 。
 
 `npm run check` 验证 4,004 个姿态采样点、顶面/墙面接触、轮胎离地间隙、翻转和落地。`cases/roadster/tests/qa.mjs` 使用 Playwright 与 Chrome 检查实际操作、离线运行、手机排版和减少动态效果；可用 PLAYWRIGHT_PATH / CHROME_PATH 指定本机路径。截图与记录位于 cases/roadster/shots/。
 

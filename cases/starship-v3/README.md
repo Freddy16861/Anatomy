@@ -4,7 +4,7 @@ Fredgineer 的第四个独立案例。真正的 Three.js 三维几何、PBR 金�
 
 ## 浏览
 
-项目根目录双击 `start-server.bat`，然后打开 http://127.0.0.1:4189/cases/starship-v3/ 。作品集首页也有入口。停止使用根目录的 `stop-server.bat`。
+项目根目录双击 `start-server.bat`，然后打开 http://127.0.0.1:4190/cases/starship-v3/ 。作品集首页也有入口。停止使用根目录的 `stop-server.bat`。
 
 离线文件：`dist/exports/starship-v3.html`，双击可独立运行，材质环境光、实拍参考和代码均已内嵌，无运行时网络请求。
 

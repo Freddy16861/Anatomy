@@ -16,7 +16,7 @@ try {
   $after = Read-State
   Assert-True ([int]$after.processes[0].processId -eq $ownedId) 'Repeat start spawned another service'
   Assert-True ((Get-Process -Id $ownedId).MainWindowHandle -eq [IntPtr]::Zero) 'Service has a visible main window'
-  $response = Invoke-WebRequest -Uri 'http://127.0.0.1:4189/' -UseBasicParsing -TimeoutSec 5
+  $response = Invoke-WebRequest -Uri 'http://127.0.0.1:4190/' -UseBasicParsing -TimeoutSec 5
   Assert-True ($response.StatusCode -eq 200 -and $response.Content.Contains('Fredgineer')) 'Front end health check failed'
   & cmd.exe /d /c (Join-Path $projectRoot 'stop-server.bat')
   Assert-True ($LASTEXITCODE -eq 0) 'Stop failed'

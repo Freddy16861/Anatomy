@@ -4,7 +4,7 @@
 
 ## 直接使用
 
-在项目根目录双击 `start-server.bat` 打开作品集，再选择“韦伯望远镜”；案例地址为 http://127.0.0.1:4189/cases/jwst/ 。停止服务用 `stop-server.bat`。
+在项目根目录双击 `start-server.bat` 打开作品集，再选择“韦伯望远镜”；案例地址为 http://127.0.0.1:4190/cases/jwst/ 。停止服务用 `stop-server.bat`。
 
 也可以双击 `dist/exports/jwst.html` 直接打开。单个文件内置三维引擎、样式和模型，零网络请求；需要支持 WebGL 2 的浏览器。
 

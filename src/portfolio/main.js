@@ -1,6 +1,12 @@
 import { createTr } from '../i18n/core.js';
 createTr({});
+// When FreddyLab hosts this portfolio under /fredgineer/, offer a way back to FreddyLab.
+// Standalone (own server, file://, offline export) the link stays hidden.
+if(location.protocol!=='file:'&&/^\/fredgineer(\/|$)/.test(location.pathname)){
+  document.querySelector('.freddylab-link')?.removeAttribute('hidden');
+}
 const button=document.getElementById('theme');
+button.setAttribute('aria-pressed',String(document.body.classList.contains('dark')));
 button.addEventListener('click',()=>{
   const dark=document.body.classList.toggle('dark');
   button.setAttribute('aria-pressed',String(dark));
