@@ -17,3 +17,4 @@ cases/*/preview.html
 
 # Raw frames for the FreddyLab teardown reel (regenerate: node scripts/capture-explode-loop.mjs)
 video_intro/wall-loop/frames/
+/video_intro
