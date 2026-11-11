@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "checks": [
+    "scene built (732 draw calls); antenna 67.5°, rack 38°, launcher with tractor 16.7 m long",
+    "eight modes at representative stages; antenna/rack angles, kill-chain time, intercept altitude 12.1 km and the Dhahran error match the pure model",
+    "four threats intercepted from the viewport buttons; GEM-T fly-out; four load-outs counted",
+    "nine parts selectable; focus opens the right view; missile half-section; scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "labs: late reaction intercepts at 4.2 km, 50 s fails; Dhahran preset 687 m and lost, 8 h = 20 %, patch removes the drift — all from the pure model",
+    "six-step scroll story; step buttons jump into the lab",
+    "theme toggle",
+    "390px mobile layout in all eight modes, no horizontal overflow",
+    "offline export; reduced motion static until the user plays",
+    "English page fully translated, including live labels and readouts",
+    "offline portfolio → Patriot → portfolio"
+  ],
+  "initial": {
+    "mode": "battery",
+    "progress": 0.05,
+    "playing": false,
+    "cut": false,
+    "selected": "radar",
+    "phase": 0,
+    "params": {
+      "threat": "tbm",
+      "interceptor": "mse",
+      "load": "mse"
+    },
+    "camera": [
+      -227.58760721011475,
+      141.29380360505738,
+      153.68679502824818
+    ],
+    "target": [
+      55,
+      0,
+      35
+    ],
+    "render": {
+      "calls": 732,
+      "triangles": 356134
+    },
+    "reduced": false,
+    "inView": true,
+    "labels": [
+      "雷达",
+      "交战控制站",
+      "电源车",
+      "发射车 × 6"
+    ],
+    "readout": [
+      "AN/MPQ-65 · C",
+      "全连唯一有人",
+      "2 × 150 kW · 400 Hz",
+      "最高 30.8 m",
+      "12 枚 MSE 或 4 枚 GEM-T",
+      "不到 1 小时"
+    ],
+    "state": "6 辆",
+    "trace": false,
+    "elev": 38,
+    "tilt": 67.5,
+    "rounds": 3
+  },
+  "errors": [],
+  "requests": []
+}

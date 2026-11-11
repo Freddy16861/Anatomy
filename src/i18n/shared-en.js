@@ -218,4 +218,13 @@ export default {
   "H-Q 曲线与心脏 + 泵实验": "H-Q curve and heart + pump lab",
   "磁悬浮与人工脉动": "Maglev and the artificial pulse",
   "磁悬浮离心泵、人工脉动与体外供电": "Maglev pump, artificial pulse and external power"
+,
+  "爱国者导弹系统": "Patriot Missile System",
+  "一部雷达、几辆发射车，在几十秒里打下一枚导弹。": "One radar, a few launchers, and a missile brought down in under a minute.",
+  "MIM-104 爱国者火力单元：AN/MPQ-65 雷达、交战控制站、电源与天线车、六辆 M903 发射车。看它展开、竖起天线、抬起发射架、吊车换弹；拆开 GEM-T 与 PAC-3 MSE；跟着杀伤链从发现到直接碰撞走一遍；再用 24 位时钟复算 1991 年达兰那 0.34 秒。": "The MIM-104 Patriot fire unit: AN/MPQ-65 radar, engagement control station, power and antenna trucks and six M903 launchers. Watch it emplace, raise the antenna, elevate the launchers and reload by crane; take apart the GEM-T and the PAC-3 MSE; follow the kill chain from detection to hit-to-kill; and recompute, on a 24-bit clock, the 0.34 s that failed at Dhahran in 1991.",
+  "部署与发射车拆解": "Emplacement and launcher teardown",
+  "杀伤链与拦截实验": "Kill chain and an engagement lab",
+  "1991 达兰时钟误差": "The 1991 Dhahran clock error",
+  "相控阵雷达、杀伤链与直接碰撞": "Phased-array radar, kill chain and hit-to-kill",
+  "防空反导": "Air & missile defense"
 };
