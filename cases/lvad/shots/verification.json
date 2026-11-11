@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "checks": [
+    "scene built (189 draw calls); bench pump 151 mm tall incl. graft stub and driveline",
+    "seven modes at representative stages; flow 5.9 L/min and 3.8 W, maglev offset, artificial-pulse speed and battery state match the pure model",
+    "eleven parts selectable; focus opens the right view; half-section; scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "labs: hypertension → 3.7 L/min, 3,000 rpm backflow; high speed + low volume → suction; pulse pressure without the pulse 8 mmHg, all from the pure model",
+    "six-step scroll story; step buttons jump into the lab",
+    "theme toggle",
+    "390px mobile layout in all seven modes, no horizontal overflow",
+    "offline export; reduced motion static until the user plays",
+    "English page fully translated, including live labels and readouts",
+    "offline portfolio → LVAD → portfolio"
+  ],
+  "initial": {
+    "mode": "implant",
+    "progress": 0.05,
+    "playing": false,
+    "cut": false,
+    "selected": "rotor",
+    "phase": 0,
+    "camera": [
+      0.7976514972003843,
+      0.5934805133258462,
+      2.279004277715384
+    ],
+    "target": [
+      0,
+      0.32,
+      0
+    ],
+    "render": {
+      "calls": 189,
+      "triangles": 168178
+    },
+    "reduced": false,
+    "inView": true,
+    "labels": [
+      "腰间的控制器",
+      "腋下的电池"
+    ],
+    "readout": [
+      "5,400 rpm",
+      "5.9 L/min",
+      "3.8 W",
+      "1.8",
+      "76 mmHg",
+      "14 mmHg"
+    ],
+    "state": "5.9 L/min",
+    "trace": false
+  },
+  "errors": [],
+  "requests": []
+}

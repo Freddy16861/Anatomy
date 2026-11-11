@@ -210,4 +210,12 @@ export default {
   "水滴截面与弯曲实验": "Waterdrop section and a bend lab",
   "悬停力矩与 50 万次": "Free-stop torque and 500,000 folds",
   "水滴铰链、悬停与耐久": "Waterdrop hinge, free stop and endurance"
+,
+  "人工心脏 LVAD": "Artificial Heart LVAD",
+  "一颗 200 克的泵，悬在磁场里替心脏干活。": "A 200 g pump, floating in a magnetic field, doing the heart's work.",
+  "Abbott HeartMate 3 左心室辅助装置。看它怎样坐在左心室心尖、用人工血管接上主动脉；拆开 200 克的钛泵，剖开看血从中间进、被悬浮的转子甩出去；颠一下看磁悬浮怎样几十毫秒内回中，再看每 2 秒一次的人工脉动、腰间的控制器和两块电池，以及四代泵同比例对比。": "The Abbott HeartMate 3 left ventricular assist device. See how it sits on the apex of the left ventricle with a graft to the aorta; take apart the 200 g titanium pump and cut it open to watch blood enter through the middle and get flung out by the floating rotor; give it a jolt and watch the maglev recentre within tens of milliseconds; then see the artificial pulse every 2 seconds, the controller on the belt with two batteries, and four generations of pump at one scale.",
+  "植入位置与爆炸拆解": "Implant position and exploded view",
+  "H-Q 曲线与心脏 + 泵实验": "H-Q curve and heart + pump lab",
+  "磁悬浮与人工脉动": "Maglev and the artificial pulse",
+  "磁悬浮离心泵、人工脉动与体外供电": "Maglev pump, artificial pulse and external power"
 };

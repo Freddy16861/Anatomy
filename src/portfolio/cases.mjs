@@ -240,4 +240,14 @@ export const cases = [{
   template: 'cases/fold7-hinge/index.template.html',
   check: 'cases/fold7-hinge/tests/check.mjs', qa: 'cases/fold7-hinge/tests/qa.mjs',
   defines: { __STUDIO_HDR__: { file: 'assets/studio_small_09_1k.hdr', encoding: 'base64' } }
+}, {
+  id: 'lvad', group: 'medical', title: '人工心脏 LVAD', subtitle: '一颗 200 克的泵，悬在磁场里替心脏干活。', headerTag: '磁悬浮离心泵、人工脉动与体外供电',
+  category: '医疗设备', year: '2026', number: '022',
+  description: 'Abbott HeartMate 3 左心室辅助装置。看它怎样坐在左心室心尖、用人工血管接上主动脉；拆开 200 克的钛泵，剖开看血从中间进、被悬浮的转子甩出去；颠一下看磁悬浮怎样几十毫秒内回中，再看每 2 秒一次的人工脉动、腰间的控制器和两块电池，以及四代泵同比例对比。',
+  tags: ['植入位置与爆炸拆解', 'H-Q 曲线与心脏 + 泵实验', '磁悬浮与人工脉动'],
+  cover: 'cases/lvad/assets/cover.webp', coverWidth: 3840, coverHeight: 1800,
+  entry: 'cases/lvad/src/main.js', css: 'cases/lvad/src/style.css',
+  template: 'cases/lvad/index.template.html',
+  check: 'cases/lvad/tests/check.mjs', qa: 'cases/lvad/tests/qa.mjs',
+  defines: { __STUDIO_HDR__: { file: 'assets/studio_small_09_1k.hdr', encoding: 'base64' } }
 }];
