@@ -161,6 +161,16 @@ export const cases = [{
   check: 'cases/ford-carrier/tests/check.mjs', qa: 'cases/ford-carrier/tests/qa.mjs',
   defines: { __STUDIO_HDR__: { file: 'assets/studio_small_09_1k.hdr', encoding: 'base64' } }
 }, {
+  id: 'f22-raptor', group: 'transport', title: 'F-22 猛禽战斗机', subtitle: '不开加力也能超音速，雷达上只有一粒沙。', headerTag: '隐身、超音速巡航与推力矢量',
+  category: '战斗机', year: '2026', number: '021',
+  description: '18.9 米长、两台 F119 的第五代战斗机。剖开 S 形进气道和发动机，看喷口上下偏转把机头抬到 60°，弹舱门折叠打开放出导弹，再让一部雷达绕着它转一圈。',
+  tags: ['剖视与拆解', '超巡与推力矢量计算', '弹舱发射与雷达回波'],
+  cover: 'cases/f22-raptor/assets/cover.webp', coverWidth: 3840, coverHeight: 1800,
+  entry: 'cases/f22-raptor/src/main.js', css: 'cases/f22-raptor/src/style.css',
+  template: 'cases/f22-raptor/index.template.html',
+  check: 'cases/f22-raptor/tests/check.mjs', qa: 'cases/f22-raptor/tests/qa.mjs',
+  defines: { __STUDIO_HDR__: { file: 'assets/studio_small_09_1k.hdr', encoding: 'base64' } }
+}, {
   id: 'quantum-willow', group: 'compute', title: 'Willow 量子计算机', subtitle: '最热闹的计算，发生在最冷的地方。', headerTag: '低温、控制与纠错原理',
   category: '量子计算', year: '2026', number: '014',
   description: 'Google 的 105 比特超导量子计算机。降下五层屏蔽罩，看金色“吊灯”一层比一层冷到 10 mK；跟着微波脉冲穿过衰减器，翻转一个量子比特，再看表面码怎样把错误越纠越少。',
