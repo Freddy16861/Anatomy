@@ -1,5 +1,5 @@
 import {createRequire} from 'node:module';import {pathToFileURL} from 'node:url';import path from 'node:path';import assert from 'node:assert/strict';import {writeFile} from 'node:fs/promises';
-const require=createRequire(import.meta.url),{chromium}=require('playwright');
+const require=createRequire(import.meta.url),{chromium}=require(process.env.PLAYWRIGHT_PATH||'playwright');
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH || undefined,headless:true,args:['--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
 const errors=[],results=[];
 try{
