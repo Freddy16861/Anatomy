@@ -226,5 +226,14 @@ export default {
   "杀伤链与拦截实验": "Kill chain and an engagement lab",
   "1991 达兰时钟误差": "The 1991 Dhahran clock error",
   "相控阵雷达、杀伤链与直接碰撞": "Phased-array radar, kill chain and hit-to-kill",
-  "防空反导": "Air & missile defense"
+  "防空反导": "Air & missile defense",
+  "人类大脑与神经网络": "The human brain and neural networks",
+  "人类大脑与神经网络 / 从脑回到突触": "The human brain / From gyri to synapses",
+  "一颗神经元，什么时候会放电？": "When does a neuron fire?",
+  "神经科学": "Neuroscience",
+  "从脑回到突触": "From gyri to synapses",
+  "在三个 MRI 切面定位海马体，追踪看见杯子到伸手抓握的脑区协作。放大到离子通道，再改变 256 个神经元之间的连接，观察信号能传多远。": "Locate the hippocampus in three MRI planes and follow pathways from seeing a cup to reaching for it. Explore ion channels and alter connections in a 256-cell network.",
+  "三向 MRI 剖切": "Three MRI planes",
+  "动作电位与突触": "Spikes and synapses",
+  "256 个神经元": "256 neurons"
 };

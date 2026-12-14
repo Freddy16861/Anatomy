@@ -11,7 +11,7 @@
 
 Each case is a self-contained web page built with Three.js. You can rotate the model, pull it apart, cut it open, and play with small physics labs whose numbers come from published data. Every case also exports as a single offline HTML file. The interface is in English by default and switches to Simplified Chinese from the menu in the top-right corner.
 
-## Cases (24)
+## Cases (25)
 
 | Group | Cases |
 |---|---|
@@ -21,7 +21,7 @@ Each case is a self-contained web page built with Three.js. You can rotate the m
 | Chips & computing | ASML EUV lithography, NVIDIA Rubin GPU, Google Willow quantum computer |
 | AI | World model · Waymo, World model (first version) |
 | Robots | Tesla Optimus |
-| Medical | Neuralink BCI, da Vinci 5 surgical robot, ECMO, MRI (MAGNETOM Vida), LVAD artificial heart |
+| Medical | Neuralink BCI, da Vinci 5 surgical robot, ECMO, MRI (MAGNETOM Vida), LVAD artificial heart, the human brain and neural networks |
 | Consumer electronics | Meta Ray-Ban Display & Neural Band, Galaxy Z Fold7 hinge |
 
 `src/portfolio/cases.mjs` is the registry; the home page and the build follow it.

@@ -257,4 +257,17 @@ export const cases = [{
   template: 'cases/patriot/index.template.html',
   check: 'cases/patriot/tests/check.mjs', qa: 'cases/patriot/tests/qa.mjs',
   defines: { __STUDIO_HDR__: { file: 'assets/studio_small_09_1k.hdr', encoding: 'base64' } }
+}, {
+  id: 'brain', group: 'medical', title: '人类大脑与神经网络', subtitle: '一颗神经元，什么时候会放电？', headerTag: '从脑回到突触',
+  category: '神经科学', year: '2026', number: '025',
+  description: '在三个 MRI 切面定位海马体，追踪看见杯子到伸手抓握的脑区协作。放大到离子通道，再改变 256 个神经元之间的连接，观察信号能传多远。',
+  tags: ['三向 MRI 剖切', '动作电位与突触', '256 个神经元'],
+  cover: 'cases/brain/assets/cover.webp', coverWidth: 3840, coverHeight: 1800,
+  entry: 'cases/brain/src/main.js', css: 'cases/brain/src/style.css',
+  template: 'cases/brain/index.template.html',
+  check: 'cases/brain/tests/check.mjs', qa: 'cases/brain/tests/qa.mjs',
+  defines: { __BRAIN__: { file: 'cases/brain/assets/surface.bin', encoding: 'base64' },
+    __ATLAS__: { file: 'cases/brain/assets/atlas.gz', encoding: 'base64' },
+    __MNI_NOTICE__: { file: 'cases/brain/assets/MNI-LICENSE', encoding: 'utf8' },
+    __NOTICE__: { file: 'cases/brain/assets/NILEARN-LICENSE', encoding: 'utf8' } }
 }];

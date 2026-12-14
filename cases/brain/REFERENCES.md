@@ -1,0 +1,10 @@
+# 数据与示意范围
+
+- [Nilearn fsaverage5](https://github.com/nilearn/nilearn/tree/main/nilearn/datasets/data/fsaverage5) 提供 FreeSurfer 平均皮层表面。[数据说明](https://nilearn.github.io/stable/modules/generated/nilearn.datasets.load_fsaverage_data.html)。见 assets/NILEARN-LICENSE，页面亦内嵌许可。surface.bin 左、右依次保存 pial、infl、sulc 和 pial 三角索引。各侧有 10,242 个顶点、20,480 个面。坐标与深度乘 100 四舍五入，存小端 Int16，索引为 Uint16。膨胀表面平移后插值，展示时调整缩放。展开和半球分离属于可视化变换。坐标粗分四叶，非临床图谱。
+- [OpenStax Biology 2e 35.3](https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system) 用于脑叶功能说明。展开视图仅含皮层，图谱视图另有小脑、脑干和深部结构。
+- [TemplateFlow ICBM 152 2009c Asymmetric](https://github.com/templateflow/tpl-MNI152NLin2009cAsym) 的 res-01_desc-brain_T1w 和 res-01_seg-aparcaseg_dseg 为同空间数据，来自 Fonov 等的群体模板。见 assets/MNI-LICENSE 和页面内许可。运行 python cases/brain/tests/prepare_atlas.py 可从 assets 下的两份原始 NIfTI 重建 atlas.gz，需 NumPy 和 SciPy。1 mm 体素，193 × 229 × 193，原点偏移 −96、−132、−78 mm。按 [FreeSurfer 标签表](https://github.com/freesurfer/freesurfer/blob/dev/distribution/FreeSurferColorLUT.txt) 合并双侧结构。切片灰阶量化为 8 位。三角面由体素边界提取并平滑，大脑外形和白质每两点采样，其他结构逐点采样。图谱与 fsaverage5 为不同空间，不能逐点对应。
+- [视觉通路](https://www.ncbi.nlm.nih.gov/books/NBK10884/)、[听觉通路](https://www.ncbi.nlm.nih.gov/books/NBK532311/) 和 [外侧裂](https://www.ncbi.nlm.nih.gov/sites/books/NBK574552/) 供示意参考。彩色线束由稀疏控制点和带固定种子的偏移生成，血管是投影到皮层的示意树。两者均非实测。功能演示省略双侧联系、反馈和部分中继。
+- [Hodgkin–Huxley 模型](https://neuronaldynamics.epfl.ch/online/Ch2.S2.html) 采用经典鱿鱼轴突参数，静息初值 −65 mV，Na、K、漏电导 120、36、0.3 mS/cm²，反转电位 50、−77、−54.387 mV。中点法步长 0.01 ms，向上越过 0 mV 计数。离子动画和通道形状示意，数值以曲线为准。
+- [配对时差与可塑性](https://neuronaldynamics.epfl.ch/online/Ch19.S5.html)。256 节点模型中每步 1 ms，延迟 3–8 ms。以 0.45 为基准，正负时差的每次增量分别为 0.048 或 −0.051 乘 exp(−|Δt|/20)，零时差约定为零。统一作用在组间兴奋连接，权重限定在 0 至 1。没有从群体放电中反向学习，也不模拟个体记忆。
+- [OpenStax Biology 35.2](https://openstax.org/books/biology/pages/35-2-how-neurons-communicate) 用于轴突传导、髓鞘和化学突触。动作电位用亮点表示，囊泡、受体、递质为教学示意。没有模拟分子动力学。
+- [Gerstner 等，Neuronal Dynamics §1.3](https://neuronaldynamics.epfl.ch/online/Ch1.S3.html) 给出漏积分发放模型。每步 V ← −70 + (V + 70) exp(−1/20) + Σw。到达 −50 mV 标记放电，复位到 −70 mV，之后两个采样点保持复位。输入源从 5、7、9 ms 开始，连接延迟 6 ms。权重为教学设定。三路输入是外部脉冲序列，余下五个单元采用上述计算。图中展示阈值事件，不模拟真实动作电位波形。

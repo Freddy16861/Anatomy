@@ -11,7 +11,7 @@
 
 基于 Anatomy 创作方法的交互式解说图作品集：3D 模型、爆炸拆解、剖视和原理实验，也是 AI 科普视频的画面来源。每个案例可独立开发、验证，并导出成单个离线 HTML。界面默认英文，右上角可切换简体中文。
 
-## 案例（24 个）
+## 案例（25 个）
 
 | 分组 | 案例 |
 |---|---|
@@ -21,7 +21,7 @@
 | 芯片与计算 | ASML EUV 光刻机、NVIDIA Rubin GPU、Willow 量子计算机 |
 | AI | 世界模型 · Waymo、世界模型 · 小推版（初版） |
 | 机器人 | Optimus 人形机器人 |
-| 医疗 | Neuralink 脑机接口、达芬奇 5 手术机器人、ECMO、核磁共振 MRI、人工心脏 LVAD |
+| 医疗 | Neuralink 脑机接口、达芬奇 5 手术机器人、ECMO、核磁共振 MRI、人工心脏 LVAD、人类大脑与神经网络 |
 | 消费电子 | Meta Ray-Ban Display 与 Neural Band、折叠屏铰链 |
 
 以 `src/portfolio/cases.mjs` 的登记为准。品牌、导航和首页由公共层统一提供。
@@ -66,6 +66,7 @@ cases/fold7-hinge/         折叠屏铰链：src/data.js 弯曲段曲率与长�
 cases/lvad/                人工心脏 LVAD：src/data.js H-Q 曲线、人工脉动、心脏 + 泵集总模型、磁悬浮回路、心脏 SDF 与泵 / 人工血管 / 导线布局，heart/pump/body/flow/compare.js 几何，tests/ 校验与验收
 cases/wendelstein-7x/      Wendelstein 7-X 仿星器：src/data.js VMEC 边界、线圈、毕奥–萨伐尔、磁岛、ECRH 与 ISS04 放电模型，model.js/site.js 几何，flow.js 磁力线、磁岛、微波与热流，tests/ 校验与验收
 cases/patriot/              爱国者导弹系统：src/ 雷达、发射车、拦截与时钟漂移模型，tests/ 校验与验收
+cases/brain/                人类大脑与神经网络：src/ 皮层、脑区图谱、神经元与网络模型，tests/ 校验与验收
 assets/mascot/             频道吉祥物小推的角色设定
 assets/                   公共环境光、品牌 SVG
 scripts/                  统一构建、静态服务、作品集验收
