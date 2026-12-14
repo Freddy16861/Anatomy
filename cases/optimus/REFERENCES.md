@@ -53,7 +53,7 @@
 | [Wikimedia Commons：Optimus bot at Tesla showroom, 2025-11-18](https://commons.wikimedia.org/wiki/File:Optimus_bot_at_Tesla_showroom_-_20251118_-_01.jpg) | 正面全身：肩带形状、上臂外侧黑色绗缝护垫、前臂外露驱动与镀铬拉杆、膝部无球形关节、深灰色脚 | 上臂护垫、前臂、膝、脚 |
 | [Wikimedia Commons：上海展台的 Optimus](https://commons.wikimedia.org/wiki/File:Ambassador_Burns_speaks_to_a_woman_in_front_of_a_robot.jpg)、[We, Robot 现场跳舞照](https://commons.wikimedia.org/wiki/File:Robo-dancing_dance_dance_revolution.jpg) | 侧面与动态姿态下的比例 | 比例核对 |
 
-| 用户提供的参考（`cases/optimus/pic/`，5 张照片与 1 段特斯拉招聘宣传视频） | 正面与 3/4 视角的整体轮廓与锥度、胸甲包裹与弧形下沿、上臂三角肌分缝、大腿内侧黑色斜切嵌板、胫骨护板与外露的小腿执行器、运动鞋形的脚、面罩轮廓灯带；视频里有站立与挥手的全身镜头 | 第二次外形修正（`src/body.js`） |
+| 用户提供的参考（5 张照片与 1 段特斯拉招聘宣传视频，仅作本地参考，未收入本仓库） | 正面与 3/4 视角的整体轮廓与锥度、胸甲包裹与弧形下沿、上臂三角肌分缝、大腿内侧黑色斜切嵌板、胫骨护板与外露的小腿执行器、运动鞋形的脚、面罩轮廓灯带；视频里有站立与挥手的全身镜头 | 第二次外形修正（`src/body.js`） |
 
 胸甲上的特斯拉字样没有复刻。参考素材不进入构建产物。
 

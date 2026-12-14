@@ -65,10 +65,7 @@ export const cases = [{
   template: 'cases/starship-v3/index.template.html',
   check: 'cases/starship-v3/tests/check.mjs', qa: 'cases/starship-v3/tests/qa.mjs',
   defines: {
-    __STUDIO_HDR__: { file: 'assets/studio_small_09_1k.hdr', encoding: 'base64' },
-    
-    
-    
+    __STUDIO_HDR__: { file: 'assets/studio_small_09_1k.hdr', encoding: 'base64' }
   }
 }, {
   id: 'starlink', group: 'space', title: '星链', subtitle: '头顶 550 公里的网线。', headerTag: '卫星结构与网络原理',

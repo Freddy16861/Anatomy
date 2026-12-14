@@ -24,11 +24,11 @@
 
 来源报道：https://www.ixbt.com/news/2026/02/27/2026-spacex-starship-v3.html
 
-- `assets/s39-rollout-reference.jpg`：S39 在厂房出口的整体正面照片。原图 https://www.ixbt.com/img/n1/news/2026/1/5/HCHcGSeasAAOM2__large.jpg 。图片署名按报道为 SpaceX，报道转载。亲眼查看用于轮廓、前后翼位置及隔热瓦表面比对。
-- `assets/s39-heatshield-reference.jpg`：S39 襟翼 / 隔热瓦近照。原图 https://www.ixbt.com/img/n1/news/2026/1/5/HCHcEXHXEAA8cqm_large.jpg 。SpaceX 图片，经上述报道转载。用于瓦片间隙、襟翼边缘和铰链附近细节。
-- `assets/nasa-v3-wind-tunnel.jpg`：NASA 工程师和助推器风洞模型。原图 https://www.nasa.gov/wp-content/uploads/2026/07/acd25-0156-005.jpg?w=1024 。图片署名 NASA，来自上面的 NASA 原始文章。
+- S39 在厂房出口的整体正面照片（未收入本仓库）。原图 https://www.ixbt.com/img/n1/news/2026/1/5/HCHcGSeasAAOM2__large.jpg 。图片署名按报道为 SpaceX，报道转载。亲眼查看用于轮廓、前后翼位置及隔热瓦表面比对。
+- S39 襟翼 / 隔热瓦近照（未收入本仓库）。原图 https://www.ixbt.com/img/n1/news/2026/1/5/HCHcEXHXEAA8cqm_large.jpg 。SpaceX 图片，经上述报道转载。用于瓦片间隙、襟翼边缘和铰链附近细节。
+- NASA 工程师和助推器风洞模型（未收入本仓库）。原图 https://www.nasa.gov/wp-content/uploads/2026/07/acd25-0156-005.jpg?w=1024 。图片署名 NASA，来自上面的 NASA 原始文章。
 
-照片版权归原作者所有；保留链接、署名和报道上下文，仅作为本地研究案例的参考，不表示获得第三方图片的独家或商业再授权。
+照片版权归原作者所有。本仓库和页面不再收录这三张照片，只保留原文链接和署名，页面上点“查看原图”打开原文。
 
 ## 几何与材质的证据等级
 

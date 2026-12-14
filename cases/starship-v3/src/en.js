@@ -50,6 +50,7 @@ export default {
   "隔热瓦与襟翼": "Heat-shield tiles and flaps",
   "观察单瓦缝隙、边缘收口和铰链遮蔽。SpaceX 图片，经 iXBT 报道转载。": "Look at single-tile gaps, edge finishing and hinge shielding. SpaceX image, as republished in iXBT reporting.",
   "NASA 的 V3 风洞研究": "NASA's V3 wind-tunnel study",
+  "查看原图 ↗": "View original photo ↗",
   "用于了解助推器的气动构型和 V3 系统变化；不是上面级内部结构照片。NASA。": "Used to understand the booster's aerodynamic configuration and V3 system changes; not a photo of the upper stage's interior. NASA.",
   "真实到哪里，": "Wherever it is real,",
   "就说明到哪里。": "we say so.",
