@@ -270,4 +270,14 @@ export const cases = [{
     __ATLAS__: { file: 'cases/brain/assets/atlas.gz', encoding: 'base64' },
     __MNI_NOTICE__: { file: 'cases/brain/assets/MNI-LICENSE', encoding: 'utf8' },
     __NOTICE__: { file: 'cases/brain/assets/NILEARN-LICENSE', encoding: 'utf8' } }
+}, {
+  id: 'helion-polaris', group: 'energy', title: 'Helion Polaris 聚变机', subtitle: '两团等离子体对撞，再用磁场一把捏紧。', headerTag: '脉冲磁压缩聚变与直接取电',
+  category: '聚变能源', year: '2026', number: '026',
+  description: 'Helion 第七代样机 Polaris，19 米长。看两端怎样造出两团等离子体，以百万英里时速对撞，再压到 15 特斯拉、1.5 亿度；剖开线圈和石英管，跟着 50 兆焦从电容走到磁场再走回来；最后走进 1.5 米厚的屏蔽室和近一万只电容的大厅。',
+  tags: ['整机剖视与爆炸拆解', '一次脉冲慢放 8 万倍', '压缩、能量账与触发实验'],
+  cover: 'cases/helion-polaris/assets/cover.webp', coverWidth: 3840, coverHeight: 1800,
+  entry: 'cases/helion-polaris/src/main.js', css: 'cases/helion-polaris/src/style.css',
+  template: 'cases/helion-polaris/index.template.html',
+  check: 'cases/helion-polaris/tests/check.mjs', qa: 'cases/helion-polaris/tests/qa.mjs',
+  defines: { __STUDIO_HDR__: { file: 'assets/studio_small_09_1k.hdr', encoding: 'base64' } }
 }];

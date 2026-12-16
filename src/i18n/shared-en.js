@@ -235,5 +235,13 @@ export default {
   "在三个 MRI 切面定位海马体，追踪看见杯子到伸手抓握的脑区协作。放大到离子通道，再改变 256 个神经元之间的连接，观察信号能传多远。": "Locate the hippocampus in three MRI planes and follow pathways from seeing a cup to reaching for it. Explore ion channels and alter connections in a 256-cell network.",
   "三向 MRI 剖切": "Three MRI planes",
   "动作电位与突触": "Spikes and synapses",
-  "256 个神经元": "256 neurons"
+  "256 个神经元": "256 neurons",
+  "聚变能源": "Fusion energy",
+  "Helion Polaris 聚变机": "Helion Polaris fusion machine",
+  "两团等离子体对撞，再用磁场一把捏紧。": "Fire two plasmas at each other, then squeeze them with a magnetic field.",
+  "Helion 第七代样机 Polaris，19 米长。看两端怎样造出两团等离子体，以百万英里时速对撞，再压到 15 特斯拉、1.5 亿度；剖开线圈和石英管，跟着 50 兆焦从电容走到磁场再走回来；最后走进 1.5 米厚的屏蔽室和近一万只电容的大厅。": "Polaris, Helion’s seventh prototype, 19 m long. See both ends make a plasma, fire them together at a million miles per hour and squeeze them to 15 tesla and 150 million degrees. Cut open the coils and quartz tube, follow 50 MJ from capacitors to magnetic field and back, then walk into the 1.5 m thick shield vault and a hall of nearly ten thousand capacitors.",
+  "整机剖视与爆炸拆解": "Cutaway and exploded views",
+  "一次脉冲慢放 8 万倍": "One pulse, slowed 80,000×",
+  "压缩、能量账与触发实验": "Compression, energy and timing labs",
+  "脉冲磁压缩聚变与直接取电": "Pulsed magnetic fusion and direct electricity"
 };

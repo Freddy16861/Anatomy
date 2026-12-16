@@ -11,13 +11,13 @@
 
 基于 Anatomy 创作方法的交互式解说图作品集：3D 模型、爆炸拆解、剖视和原理实验，也是 AI 科普视频的画面来源。每个案例可独立开发、验证，并导出成单个离线 HTML。界面默认英文，右上角可切换简体中文。
 
-## 案例（25 个）
+## 案例（26 个）
 
 | 分组 | 案例 |
 |---|---|
 | 航天 | 韦伯望远镜、星舰 V3、星链、猛禽 3 发动机 |
 | 交通与重型工程 | Roadster、Prufrock 盾构机、福特号航空母舰、F-22 猛禽战斗机、爱国者导弹系统 |
-| 能源 | Tesla Megapack 储能柜、Wendelstein 7-X 仿星器 |
+| 能源 | Tesla Megapack 储能柜、Wendelstein 7-X 仿星器、Helion Polaris 聚变机 |
 | 芯片与计算 | ASML EUV 光刻机、NVIDIA Rubin GPU、Willow 量子计算机 |
 | AI | 世界模型 · Waymo、世界模型 · 小推版（初版） |
 | 机器人 | Optimus 人形机器人 |
@@ -67,6 +67,7 @@ cases/lvad/                人工心脏 LVAD：src/data.js H-Q 曲线、人工�
 cases/wendelstein-7x/      Wendelstein 7-X 仿星器：src/data.js VMEC 边界、线圈、毕奥–萨伐尔、磁岛、ECRH 与 ISS04 放电模型，model.js/site.js 几何，flow.js 磁力线、磁岛、微波与热流，tests/ 校验与验收
 cases/patriot/              爱国者导弹系统：src/ 雷达、发射车、拦截与时钟漂移模型，tests/ 校验与验收
 cases/brain/                人类大脑与神经网络：src/ 皮层、脑区图谱、神经元与网络模型，tests/ 校验与验收
+cases/helion-polaris/       Helion Polaris 聚变机：src/ 线圈、等离子体、厂房与脉冲模型，tests/ 校验与验收
 assets/mascot/             频道吉祥物小推的角色设定
 assets/                   公共环境光、品牌 SVG
 scripts/                  统一构建、静态服务、作品集验收
@@ -128,6 +129,7 @@ dist/exports/<id>.html     可独立分发的离线案例
 - `node cases/fold7-hinge/tests/qa.mjs`：折叠屏铰链浏览器验收，含七个模式读数、部件点选与剖视、弯曲与手感两个实验、滚动讲解、英文页与手机布局（加 `--cover` 导出封面）。
 - `node cases/lvad/tests/qa.mjs`：人工心脏 LVAD 浏览器验收，含七个模式读数、部件点选与剖视、H-Q 与心脏 + 泵两个实验、滚动讲解、英文页与手机布局（加 `--cover` 导出封面）。
 - `node cases/ecmo/tests/qa.mjs`：ECMO 浏览器验收，含泵与膜肺、病人两个实验、七个模式、英文页与手机布局（加 `--cover` 导出封面）。
+- `node cases/helion-polaris/tests/qa.mjs`：Helion Polaris 聚变机浏览器验收，含八个模式读数、部件点选与剖视、压缩 / 能量账 / 触发误差三个实验、滚动讲解、英文页与手机布局（加 `--cover` 导出封面，设 `QA_GPU=1` 用显卡加速）。
 - `npm run qa:portfolio`：首页、品牌、全部案例的进入与返回、离线文件与手机布局（需要先启动本地服务）。
 - `powershell -ExecutionPolicy Bypass -File scripts/check-launchers.ps1`：冷启动、重复启动、停止、重复停止、无关进程保留。
 

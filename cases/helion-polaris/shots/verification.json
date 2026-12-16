@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "checks": [
+    "scene built (313 draw calls); machine 20.2 m long",
+    "eight modes at 35 stages; field, temperature and bank readouts match the pure model",
+    "fuel and recovery switches change yield and returned energy",
+    "twelve parts selectable; section cut; scene picking",
+    "playback, pause, slider and keyboard",
+    "orbit drag",
+    "three labs: every preset matches the pure model",
+    "six-step scroll story; step buttons jump into the studio",
+    "theme toggle",
+    "390px mobile layout in all eight modes, no horizontal overflow",
+    "offline export; reduced motion static until the user plays",
+    "English page fully translated, including live labels and readouts",
+    "offline portfolio → Helion → portfolio"
+  ],
+  "initial": {
+    "mode": "machine",
+    "progress": 0.05,
+    "playing": false,
+    "cut": false,
+    "selected": "comp",
+    "phase": 0,
+    "params": {
+      "fuel": "dt",
+      "eta": 0.95
+    },
+    "cutZ": null,
+    "camera": [
+      -14.232615286556534,
+      9.679140173358542,
+      29.150539128302096
+    ],
+    "target": [
+      -0.5925925925925927,
+      2.1,
+      0
+    ],
+    "render": {
+      "calls": 313,
+      "triangles": 1797110
+    },
+    "reduced": false,
+    "inView": true,
+    "labels": [
+      "生成段线圈",
+      "加速段线圈",
+      "压缩段线圈",
+      "1.75 m"
+    ],
+    "readout": [
+      "50+ MJ",
+      "15+ T",
+      "> 500 GW",
+      "13 keV ≈ 1.5 亿°C",
+      "3,800",
+      "每团 447 km/s"
+    ],
+    "state": "13 keV",
+    "trace": false,
+    "plasma": false,
+    "tubeY": 0,
+    "endX": 0
+  },
+  "errors": [],
+  "requests": []
+}

@@ -11,13 +11,13 @@
 
 Each case is a self-contained web page built with Three.js. You can rotate the model, pull it apart, cut it open, and play with small physics labs whose numbers come from published data. Every case also exports as a single offline HTML file. The interface is in English by default and switches to Simplified Chinese from the menu in the top-right corner.
 
-## Cases (25)
+## Cases (26)
 
 | Group | Cases |
 |---|---|
 | Space | James Webb Space Telescope, Starship V3, Starlink, Raptor 3 engine |
 | Transport & heavy engineering | Tesla Roadster, Boring Company Prufrock TBM, USS Gerald R. Ford, F-22 Raptor, Patriot missile system |
-| Energy | Tesla Megapack, Wendelstein 7-X stellarator |
+| Energy | Tesla Megapack, Wendelstein 7-X stellarator, Helion Polaris fusion machine |
 | Chips & computing | ASML EUV lithography, NVIDIA Rubin GPU, Google Willow quantum computer |
 | AI | World model · Waymo, World model (first version) |
 | Robots | Tesla Optimus |
